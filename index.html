@@ -1,0 +1,2215 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>광교 자연앤센트레빌(A17) 입주자 FAQ & 생활정보 가이드</title>
+  <meta name="description" content="광교 자연앤센트레빌(A17) 입주자 모임 카카오톡 대화 23,236건을 분석해 정리한 자주 묻는 질문(출처·신뢰도 표기)과 단지·자금·학군·교통·맛집 유용한 정보 가이드" />
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet" />
+  <meta name="googlebot" content="noindex, nofollow" />
+  <meta name="Yeti" content="noindex, nofollow" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:title" content="광교 자연앤센트레빌(A17) 입주자 FAQ & 생활정보 가이드" />
+  <meta property="og:description" content="입주자 모임 대화 23,236건 분석 · 출처/신뢰도 표기 FAQ 22선, 단지·자금·학군·교통, 주변 맛집·카페 20곳 총정리" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    (function() {
+      try {
+        var saved = localStorage.getItem('a17-theme');
+        if (saved === 'dark' || (!saved && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <style>
+    :root {
+      --background: #f8fafc;
+      --content: #ffffff;
+      --card: #ffffff;
+      --sidebar: #f1f5f9;
+      --border: #e2e8f0;
+      --card-border: #edf2f7;
+      --foreground: #0f172a;
+      --muted-foreground: #475569;
+      --placeholder: #94a3b8;
+      --code-foreground: #1e293b;
+      --primary: #2563eb;
+      --primary-foreground: #ffffff;
+      --secondary: #f1f5f9;
+      --secondary-foreground: #0f172a;
+      --accent: #eff6ff;
+      --link: #1d4ed8;
+      --success: #15803d;
+      --warning: #b45309;
+      --error: #b91c1c;
+      --chart-1: #2563eb;
+      --chart-2: #0d9488;
+      --chart-3: #d97706;
+      --chart-4: #4f46e5;
+      --chart-5: #dc2626;
+      --chart-6: #0284c7;
+    }
+    html.dark {
+      --background: #0b1120;
+      --content: #111827;
+      --card: #151e31;
+      --sidebar: #111827;
+      --border: #26334d;
+      --card-border: #1e293b;
+      --foreground: #f1f5f9;
+      --muted-foreground: #94a3b8;
+      --placeholder: #64748b;
+      --code-foreground: #e2e8f0;
+      --primary: #3b82f6;
+      --primary-foreground: #ffffff;
+      --secondary: #1e293b;
+      --secondary-foreground: #f1f5f9;
+      --accent: #1e3a5f;
+      --link: #60a5fa;
+      --success: #4ade80;
+      --warning: #fbbf24;
+      --error: #f87171;
+      --chart-1: #60a5fa;
+      --chart-2: #2dd4bf;
+      --chart-3: #fbbf24;
+      --chart-4: #818cf8;
+      --chart-5: #f87171;
+      --chart-6: #38bdf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard Variable", "Pretendard", "Noto Sans KR", "Malgun Gothic", sans-serif;
+      word-break: keep-all;
+      overflow-wrap: break-word;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    /* Theme-adaptive semantic tints using color-mix */
+    .tint-success {
+      background-color: color-mix(in srgb, var(--success) 13%, transparent);
+      color: var(--success);
+      border-color: color-mix(in srgb, var(--success) 32%, transparent);
+    }
+    .tint-primary {
+      background-color: color-mix(in srgb, var(--primary) 13%, transparent);
+      color: var(--primary);
+      border-color: color-mix(in srgb, var(--primary) 32%, transparent);
+    }
+    .tint-warning {
+      background-color: color-mix(in srgb, var(--warning) 14%, transparent);
+      color: var(--warning);
+      border-color: color-mix(in srgb, var(--warning) 34%, transparent);
+    }
+    .tint-error {
+      background-color: color-mix(in srgb, var(--error) 13%, transparent);
+      color: var(--error);
+      border-color: color-mix(in srgb, var(--error) 34%, transparent);
+    }
+    .tint-muted {
+      background-color: color-mix(in srgb, var(--foreground) 6%, transparent);
+      color: var(--muted-foreground);
+      border-color: var(--border);
+    }
+    .surface-subtle {
+      background-color: color-mix(in srgb, var(--foreground) 3%, var(--card));
+    }
+    .faq-chevron {
+      transition: transform 0.2s ease;
+    }
+    .faq-open .faq-chevron {
+      transform: rotate(180deg);
+    }
+    .nav-tab {
+      position: relative;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+    .nav-tab[aria-selected="true"] {
+      color: var(--foreground);
+      font-weight: 600;
+    }
+    .nav-tab[aria-selected="true"]::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -1px;
+      height: 2px;
+      background-color: var(--primary);
+      border-radius: 2px 2px 0 0;
+    }
+    .pill-active {
+      background-color: var(--primary);
+      color: var(--primary-foreground);
+      border-color: var(--primary);
+    }
+    .card-hover {
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+    .card-hover:hover {
+      border-color: color-mix(in srgb, var(--primary) 45%, var(--border));
+    }
+    .bar-fill {
+      transition: width 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0 text-sm leading-relaxed">
+
+  <!-- Sticky Top Navigation -->
+  <header class="sticky top-0 z-40 bg-[var(--card)] border-b border-[var(--border)]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex items-center justify-between gap-3 py-3">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <div class="w-8 h-8 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] flex items-center justify-center shrink-0 font-bold text-xs tracking-tight" aria-hidden="true">A17</div>
+          <div class="min-w-0">
+            <p class="font-bold text-sm sm:text-base tracking-tight truncate">광교 자연앤센트레빌(A17) 가이드</p>
+            <p class="text-xs text-[var(--muted-foreground)] truncate hidden sm:block">입주자 모임 카톡 23,236건 분석 · 2026.11.18–12.08 기준</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <span class="hidden md:inline-flex items-center gap-1.5 text-xs px-2.5 py-1 rounded-full border border-[var(--border)] text-[var(--muted-foreground)]">
+            <span class="w-1.5 h-1.5 rounded-full bg-[var(--success)]"></span>
+            출처·신뢰도 검증 표기
+          </span>
+          <button id="btn-theme-toggle" type="button" aria-label="테마 전환" class="text-xs px-2.5 py-1.5 rounded-lg border border-[var(--border)] hover:border-[var(--primary)] text-[var(--foreground)] transition-colors cursor-pointer">
+            <span id="theme-label">다크</span>
+          </button>
+          <button id="btn-credibility-help" type="button" class="text-xs px-2.5 py-1.5 rounded-lg border border-[var(--border)] hover:border-[var(--primary)] text-[var(--foreground)] transition-colors cursor-pointer">
+            신뢰도 기준
+          </button>
+        </div>
+      </div>
+
+      <!-- Primary Menus -->
+      <nav aria-label="주요 메뉴" class="flex items-center gap-1 sm:gap-2 overflow-x-auto no-scrollbar -mb-px">
+        <button type="button" data-main-tab="faq" aria-selected="true" class="nav-tab shrink-0 px-3 sm:px-4 py-2.5 text-sm text-[var(--muted-foreground)] hover:text-[var(--foreground)] flex items-center gap-1.5 cursor-pointer">
+          <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.625 9.75a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H8.25m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H12m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0h-.375m-13.5 3.01c0 1.6 1.123 2.994 2.707 3.227 1.087.16 2.185.283 3.293.369V21l4.184-4.183a1.14 1.14 0 01.778-.332 48.294 48.294 0 005.83-.498c1.585-.233 2.708-1.626 2.708-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0012 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018z"/></svg>
+          자주 묻는 질문 (FAQ)
+          <span class="text-xs px-1.5 py-0.5 rounded-full tint-muted font-medium" id="nav-faq-count">22</span>
+        </button>
+        <button type="button" data-main-tab="info" aria-selected="false" class="nav-tab shrink-0 px-3 sm:px-4 py-2.5 text-sm text-[var(--muted-foreground)] hover:text-[var(--foreground)] flex items-center gap-1.5 cursor-pointer">
+          <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-6h.75m-.75 3h.75m-.75 3h.75M6.75 21v-3.375c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21M3 3h12m-.75 4.5H21m-3.75 3.75h.008v.008h-.008v-.008zm0 3h.008v.008h-.008v-.008zm0 3h.008v.008h-.008v-.008z"/></svg>
+          아파트 유용한 정보
+        </button>
+        <button type="button" data-main-tab="report" aria-selected="false" class="nav-tab shrink-0 px-3 sm:px-4 py-2.5 text-sm text-[var(--muted-foreground)] hover:text-[var(--foreground)] flex items-center gap-1.5 cursor-pointer">
+          <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 013 19.875v-6.75zM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V8.625zM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V4.125z"/></svg>
+          분석 리포트·신뢰도
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-5 sm:py-7 space-y-6">
+
+    <!-- ==================== MENU 1: FAQ ==================== -->
+    <section id="panel-faq" class="space-y-5">
+      <!-- Intro Header -->
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-6">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4">
+          <div class="space-y-1.5 min-w-0">
+            <h1 class="text-xl sm:text-2xl font-bold tracking-tight">광교 자연앤센트레빌(A17) 자주 묻는 질문</h1>
+            <p class="text-sm text-[var(--muted-foreground)] max-w-2xl">
+              입주자 모임 오픈채팅방(2026.11.18~12.08, 365명 참여 · 23,236건)에서 반복된 핵심 질문을 정리했습니다. 모든 답변에는 <strong class="text-[var(--foreground)] font-semibold">출처와 4단계 신뢰도</strong>를 함께 표기했습니다.
+            </p>
+          </div>
+          <div class="grid grid-cols-2 sm:flex sm:items-center gap-2 shrink-0 text-xs">
+            <div class="px-3 py-2 rounded-lg surface-subtle border border-[var(--card-border)]">
+              <div class="text-[var(--muted-foreground)]">공식 확인</div>
+              <div class="font-bold text-base text-[var(--success)] tabular-nums" id="stat-high-count">10건</div>
+            </div>
+            <div class="px-3 py-2 rounded-lg surface-subtle border border-[var(--card-border)]">
+              <div class="text-[var(--muted-foreground)]">미확정·주의</div>
+              <div class="font-bold text-base text-[var(--error)] tabular-nums" id="stat-caution-count">3건</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Search & Filter Bar -->
+        <div class="mt-4 pt-4 border-t border-[var(--card-border)] space-y-3">
+          <div class="flex flex-col sm:flex-row gap-2.5">
+            <div class="relative flex-1 min-w-0">
+              <svg class="w-4 h-4 text-[var(--muted-foreground)] absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 105.25 5.25a7.5 7.5 0 0011.4 11.4z"/></svg>
+              <input id="faq-search" type="search" placeholder="질문, 키워드, 출처 검색 (예: 아동수당, 마옵, 59 대출, 청약통장, 매원초)..." class="w-full pl-9 pr-9 py-2 text-sm rounded-lg bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] placeholder:text-[var(--muted-foreground)] focus:outline-none focus:border-[var(--primary)]" />
+              <button id="faq-search-clear" type="button" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-xs px-1.5 py-0.5 rounded text-[var(--muted-foreground)] hover:text-[var(--foreground)] cursor-pointer" aria-label="검색어 지우기">✕</button>
+            </div>
+            <div class="flex items-center gap-2 shrink-0">
+              <button id="mobile-filter-toggle" type="button" class="sm:hidden flex-1 px-3 py-2 text-xs font-medium rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] flex items-center justify-center gap-1.5 cursor-pointer">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 4.5h18M6.75 12h10.5M10.5 19.5h3"/></svg>
+                상세 필터
+                <span id="mobile-filter-badge" class="hidden px-1.5 py-0.2 rounded-full bg-[var(--primary)] text-[var(--primary-foreground)] text-xs"></span>
+              </button>
+              <select id="faq-sort" aria-label="정렬 기준" class="px-3 py-2 text-xs rounded-lg bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] focus:outline-none focus:border-[var(--primary)] cursor-pointer">
+                <option value="default">카테고리 기본순</option>
+                <option value="freq">대화 언급 많은순</option>
+                <option value="cred">신뢰도 높은순</option>
+              </select>
+              <button id="faq-toggle-all" type="button" class="px-3 py-2 text-xs font-medium rounded-lg border border-[var(--border)] bg-[var(--background)] hover:border-[var(--primary)] text-[var(--foreground)] transition-colors cursor-pointer whitespace-nowrap">
+                모두 펼치기
+              </button>
+            </div>
+          </div>
+
+          <!-- Category Pills (Always visible, horizontally scrollable on mobile) -->
+          <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5" id="category-pills" role="group" aria-label="카테고리 필터">
+            <!-- Populated by JS -->
+          </div>
+
+          <!-- Secondary Filters (Collapsible on mobile, always visible on sm+) -->
+          <div id="secondary-filters" class="hidden sm:flex flex-wrap items-center justify-between gap-2.5 pt-2 border-t border-[var(--card-border)]">
+            <div class="flex flex-wrap items-center gap-1.5" id="credibility-pills" role="group" aria-label="신뢰도 필터">
+              <span class="text-xs text-[var(--muted-foreground)] mr-1">신뢰도:</span>
+              <!-- Populated by JS -->
+            </div>
+            <div class="flex flex-wrap items-center gap-1.5" id="unit-pills" role="group" aria-label="평형 필터">
+              <span class="text-xs text-[var(--muted-foreground)] mr-1">대상:</span>
+              <!-- Populated by JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Result Meta Bar -->
+      <div class="flex flex-wrap items-center justify-between gap-2 px-1 text-xs text-[var(--muted-foreground)]">
+        <p id="faq-result-summary">전체 <strong class="text-[var(--foreground)]">22개</strong> 질문 표시 중</p>
+        <button id="faq-reset-filters" type="button" class="hidden text-[var(--link)] hover:underline cursor-pointer">필터 초기화</button>
+      </div>
+
+      <!-- FAQ List -->
+      <div id="faq-list" class="space-y-3">
+        <!-- Populated by JS -->
+      </div>
+
+      <!-- Empty State -->
+      <div id="faq-empty" class="hidden bg-[var(--card)] border border-[var(--border)] rounded-xl p-10 text-center space-y-2">
+        <p class="font-semibold text-[var(--foreground)]">조건에 맞는 질문이 없습니다.</p>
+        <p class="text-xs text-[var(--muted-foreground)]">검색어를 줄이거나 카테고리·신뢰도 필터를 초기화해 보세요.</p>
+        <button id="faq-empty-reset" type="button" class="mt-2 px-3 py-1.5 text-xs rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] cursor-pointer">필터 모두 초기화</button>
+      </div>
+    </section>
+
+    <!-- ==================== MENU 2: APARTMENT USEFUL INFO ==================== -->
+    <section id="panel-info" class="hidden space-y-5">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-6 space-y-4">
+        <div class="space-y-1">
+          <h2 class="text-xl sm:text-2xl font-bold tracking-tight">광교 자연앤센트레빌(A17) 유용한 정보</h2>
+          <p class="text-sm text-[var(--muted-foreground)]">입주예정자들이 직접 발품·유선 문의·공고문 대조로 모은 단지 스펙, 자금 비교, 학군·육아, 교통 호재, 주변 맛집·카페, 필수 링크를 주제별로 모았습니다.</p>
+        </div>
+
+        <!-- Info Sub-tabs -->
+        <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1" id="info-subtabs" role="tablist">
+          <button type="button" data-info-tab="overview" class="pill-active shrink-0 px-3.5 py-1.5 text-xs font-medium rounded-full border border-[var(--border)] cursor-pointer transition-colors">단지 개요·일정·치수</button>
+          <button type="button" data-info-tab="finance" class="shrink-0 px-3.5 py-1.5 text-xs font-medium rounded-full border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:border-[var(--primary)] cursor-pointer transition-colors">84 vs 59 자금·대출</button>
+          <button type="button" data-info-tab="living" class="shrink-0 px-3.5 py-1.5 text-xs font-medium rounded-full border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:border-[var(--primary)] cursor-pointer transition-colors">학군·보육·생활꿀팁</button>
+          <button type="button" data-info-tab="traffic" class="shrink-0 px-3.5 py-1.5 text-xs font-medium rounded-full border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:border-[var(--primary)] cursor-pointer transition-colors">교통·호재·입예협</button>
+          <button type="button" data-info-tab="food" class="shrink-0 px-3.5 py-1.5 text-xs font-medium rounded-full border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:border-[var(--primary)] cursor-pointer transition-colors">주변 맛집·카페</button>
+          <button type="button" data-info-tab="links" class="shrink-0 px-3.5 py-1.5 text-xs font-medium rounded-full border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:border-[var(--primary)] cursor-pointer transition-colors">유용한 링크 모음</button>
+        </div>
+      </div>
+
+      <!-- Sub-tab 1: 단지 개요·일정·치수 -->
+      <div id="info-overview" class="info-subpanel space-y-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-1">
+            <p class="text-xs text-[var(--muted-foreground)]">단지명 / 위치</p>
+            <p class="font-bold text-base">광교 자연앤센트레빌 (A17블록)</p>
+            <p class="text-xs text-[var(--muted-foreground)]">경기도 수원시 영통구 원천동 633 일원 (도로명 추후 확정)</p>
+          </div>
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-1">
+            <p class="text-xs text-[var(--muted-foreground)]">규모 / 시행·시공</p>
+            <p class="font-bold text-base">총 600세대 · 1701~1709동</p>
+            <p class="text-xs text-[var(--muted-foreground)]">시행: GH(경기주택도시공사) · 시공: 동부건설</p>
+          </div>
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-1">
+            <p class="text-xs text-[var(--muted-foreground)]">입주 예정 / 주차 / 안전</p>
+            <p class="font-bold text-base">2029년 10월 입주 예정</p>
+            <p class="text-xs text-[var(--muted-foreground)]">세대당 1.5대 광폭주차 · 하향식 피난구 사다리</p>
+          </div>
+        </div>
+
+        <!-- Schedule Timeline -->
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h3 class="font-bold text-base">핵심 분양·계약 타임라인</h3>
+            <span class="text-xs px-2 py-0.5 rounded-full border tint-success font-medium">높음 · 공고문/모하 확인</span>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse text-xs sm:text-sm min-w-[560px]">
+              <thead>
+                <tr class="border-b border-[var(--border)] text-[var(--muted-foreground)]">
+                  <th class="py-2 pr-3 font-medium">단계</th>
+                  <th class="py-2 px-3 font-medium">84㎡ 일반 공공분양</th>
+                  <th class="py-2 px-3 font-medium">59㎡ 지분적립형</th>
+                  <th class="py-2 pl-3 font-medium">핵심 참고사항</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-[var(--card-border)]">
+                <tr>
+                  <td class="py-2.5 pr-3 font-semibold">당첨자 발표</td>
+                  <td class="py-2.5 px-3 tabular-nums">2026.11.17</td>
+                  <td class="py-2.5 px-3 tabular-nums">2026.11.18</td>
+                  <td class="py-2.5 pl-3 text-[var(--muted-foreground)]">발표일 상이 → 부부 중복 시 84 유효, 59 부적격 처리</td>
+                </tr>
+                <tr>
+                  <td class="py-2.5 pr-3 font-semibold">서류 접수</td>
+                  <td class="py-2.5 px-3 tabular-nums">2026.11.19 ~ 11.25</td>
+                  <td class="py-2.5 px-3 tabular-nums">2026.11.20 ~ 11.25</td>
+                  <td class="py-2.5 pl-3 text-[var(--muted-foreground)]">사전예약 방문 · 보완서류는 예약 없이 제출 가능</td>
+                </tr>
+                <tr>
+                  <td class="py-2.5 pr-3 font-semibold">소득·자산 조회</td>
+                  <td class="py-2.5 px-3">12월 초~중순 결과·소명</td>
+                  <td class="py-2.5 px-3">2027년 1월 중순 전후 예상</td>
+                  <td class="py-2.5 pl-3 text-[var(--muted-foreground)]">GH 사회보장정보시스템 조회(4~6주 소요), 부적격 시 7일 소명</td>
+                </tr>
+                <tr>
+                  <td class="py-2.5 pr-3 font-semibold">정당 계약</td>
+                  <td class="py-2.5 px-3 font-semibold text-[var(--primary)] tabular-nums">2026.12.21 ~ 12.23</td>
+                  <td class="py-2.5 px-3 font-semibold text-[var(--primary)] tabular-nums">2027.01.25 ~ 01.27</td>
+                  <td class="py-2.5 pl-3 text-[var(--muted-foreground)]">분양 계약금 10% + 발코니 확장 계약금 20% 납부 · 마옵 선택</td>
+                </tr>
+                <tr>
+                  <td class="py-2.5 pr-3 font-semibold">유상옵션·예비</td>
+                  <td class="py-2.5 px-3" colspan="2">2027년 1~2월경 유상옵션 설명회·계약 및 예비당첨자 동호수 추첨(예정)</td>
+                  <td class="py-2.5 pl-3 text-[var(--muted-foreground)]">계약자 별도 공지 후 진행 (중도금 은행도 정당계약 후 협의)</td>
+                </tr>
+                <tr>
+                  <td class="py-2.5 pr-3 font-semibold">준공·입주</td>
+                  <td class="py-2.5 px-3 font-semibold tabular-nums" colspan="2">2029년 10월 예정</td>
+                  <td class="py-2.5 pl-3 text-[var(--muted-foreground)]">동탄인덕원선(인동선) 개통 시기와 맞물림</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Dimensions & Service Area -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-bold text-base">84B 모델하우스 확인 실측 치수</h3>
+              <span class="text-xs px-2 py-0.5 rounded-full border tint-primary font-medium">양호 · 모하 현장 확인</span>
+            </div>
+            <div class="grid grid-cols-2 gap-2.5 text-xs sm:text-sm">
+              <div class="p-3 rounded-lg surface-subtle border border-[var(--card-border)]">
+                <div class="text-[var(--muted-foreground)] text-xs">거실 (폭 × 깊이)</div>
+                <div class="font-bold tabular-nums mt-0.5">4.5m × 4.8m</div>
+                <div class="text-xs text-[var(--muted-foreground)] mt-0.5">소파쪽 벽 길이 3.6m</div>
+              </div>
+              <div class="p-3 rounded-lg surface-subtle border border-[var(--card-border)]">
+                <div class="text-[var(--muted-foreground)] text-xs">안방 (침실 1)</div>
+                <div class="font-bold tabular-nums mt-0.5">3.6m × 3.6m</div>
+                <div class="text-xs text-[var(--muted-foreground)] mt-0.5">정사각형 비례</div>
+              </div>
+              <div class="p-3 rounded-lg surface-subtle border border-[var(--card-border)]">
+                <div class="text-[var(--muted-foreground)] text-xs">큰 침실 / 작은 침실</div>
+                <div class="font-bold tabular-nums mt-0.5">3.0×3.5m / 2.7×3.5m</div>
+                <div class="text-xs text-[var(--muted-foreground)] mt-0.5">천장고 약 2.4m 수준</div>
+              </div>
+              <div class="p-3 rounded-lg surface-subtle border border-[var(--card-border)]">
+                <div class="text-[var(--muted-foreground)] text-xs">냉장고장 순수 공간</div>
+                <div class="font-bold tabular-nums mt-0.5">가로 약 1,830mm</div>
+                <div class="text-xs text-[var(--muted-foreground)] mt-0.5">키친핏 기준 · 깊이 700mm</div>
+              </div>
+            </div>
+            <p class="text-xs text-[var(--muted-foreground)]">출처: 입주예정자 복수(11/21·11/25) 모델하우스 직원 직접 문의. 최종 시공 도면과 미세 오차 가능.</p>
+          </div>
+
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-bold text-base">59A vs 59B 발코니 확장(서비스) 면적</h3>
+              <span class="text-xs px-2 py-0.5 rounded-full border tint-success font-medium">높음 · 모하 유선 확인</span>
+            </div>
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                <thead>
+                  <tr class="border-b border-[var(--border)] text-[var(--muted-foreground)]">
+                    <th class="py-2 pr-2 font-medium">타입</th>
+                    <th class="py-2 px-2 font-medium">확장 면적</th>
+                    <th class="py-2 pl-2 font-medium">특징</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-[var(--card-border)]">
+                  <tr>
+                    <td class="py-2.5 pr-2 font-semibold">59A</td>
+                    <td class="py-2.5 px-2 font-bold tabular-nums">19.468㎡ (약 5.89평)</td>
+                    <td class="py-2.5 pl-2 text-[var(--muted-foreground)]">별도 알파룸 없음</td>
+                  </tr>
+                  <tr>
+                    <td class="py-2.5 pr-2 font-semibold text-[var(--primary)]">59B</td>
+                    <td class="py-2.5 px-2 font-bold text-[var(--primary)] tabular-nums">37.8431㎡ (약 11.45평)</td>
+                    <td class="py-2.5 pl-2 text-[var(--muted-foreground)]">3면 돌출 외벽 구조 · 알파룸 포함 · 84형에 근접한 체감</td>
+                  </tr>
+                  <tr>
+                    <td class="py-2.5 pr-2 font-semibold">차이</td>
+                    <td class="py-2.5 px-2 font-bold tabular-nums" colspan="2">+18.38㎡ (약 5.56평 차이) · 59B 발코니 확장비 650만 원 (84B 400만 원)</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="text-xs text-[var(--muted-foreground)]">출처: 입주예정자(59㎡, 12/2) 견본주택 유선 확인, 입주예정자(12/3) 공고 확장비 대조. 59C 수치는 미안내.</p>
+          </div>
+        </div>
+
+        <!-- 단지 특화 & 커뮤니티 -->
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-2.5">
+          <h3 class="font-bold text-base">단지 설계·커뮤니티 핵심 특징 (대화 취합)</h3>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs sm:text-sm">
+            <ul class="space-y-1.5 list-disc pl-4 text-[var(--foreground)]">
+              <li><strong class="font-semibold">주차·커뮤니티</strong>: 세대당 1.5대 광폭주차장(GH 공공분양 평균 1.2~1.3대 대비 우수), 지하1~2층 고천장고 피트니스, 세대창고, 단지 내 국공립(시립) 어린이집 예정, 1702동 하부 게스트하우스 논의.</li>
+              <li><strong class="font-semibold">커뮤니티 동선</strong>: 1701동 하부 커뮤니티는 지하로 직접 연결, 1702동 하부는 외부 출입 구조.</li>
+            </ul>
+            <ul class="space-y-1.5 list-disc pl-4 text-[var(--foreground)]">
+              <li><strong class="font-semibold">화재 대피 설비</strong>: 완강기 대신 아랫층으로 내려가는 <strong class="font-semibold">하향식 피난구(사다리)</strong> 적용.</li>
+              <li><strong class="font-semibold">지대 단차</strong>: 앞동과 뒷동 약 1개 층 정도 단차(아래쪽 입구 진입 시 지하 1층 주차장, 뒷동은 지상 1층 레벨). 저층부는 하부 펌프실/집수정 위치 사전 확인 권장.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sub-tab 2: 84 vs 59 자금·대출 -->
+      <div id="info-finance" class="info-subpanel hidden space-y-4">
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h3 class="font-bold text-base">84㎡ 공공분양 vs 59㎡ 지분적립형 핵심 비교</h3>
+            <span class="text-xs px-2 py-0.5 rounded-full border tint-success font-medium">높음 · GH 방문/공고문 기준</span>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse text-xs sm:text-sm min-w-[600px]">
+              <thead>
+                <tr class="border-b border-[var(--border)] text-[var(--muted-foreground)]">
+                  <th class="py-2 pr-3 font-medium">항목</th>
+                  <th class="py-2 px-3 font-medium">84㎡ 일반 공공분양</th>
+                  <th class="py-2 pl-3 font-medium">59㎡ 지분적립형</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-[var(--card-border)]">
+                <tr>
+                  <td class="py-2.5 pr-3 font-semibold">분양가·초기 구조</td>
+                  <td class="py-2.5 px-3">약 9억 중반대 (예: 84B 10층 이상 약 9.48억)<br/><span class="text-xs text-[var(--muted-foreground)]">계약 10% · 중도금 60%(대출40+자납20) · 잔금 30%</span></td>
+                  <td class="py-2.5 pl-3">최초 지분 25% 취득 + 잔여 75% 20년간 분할 취득<br/><span class="text-xs text-[var(--muted-foreground)]">계약 10%(자납) · 입주 시 잔금 15% + 보증금(최소 6,600만~최대 3.3억)</span></td>
+                </tr>
+                <tr>
+                  <td class="py-2.5 pr-3 font-semibold">자산심사 범위</td>
+                  <td class="py-2.5 px-3">부동산(건물+토지) + 자동차가액<br/><span class="text-xs text-[var(--muted-foreground)]">현금·예금·증여 미포함</span></td>
+                  <td class="py-2.5 pl-3">총자산 <strong class="text-[var(--foreground)]">3억 6,200만 원</strong> 이하 (금융자산 포함, 부채 차감)<br/><span class="text-xs text-[var(--warning)]">금융자산 조회 시점 미정 → 계약 전 증여·입금 각별히 주의</span></td>
+                </tr>
+                <tr>
+                  <td class="py-2.5 pr-3 font-semibold">대출 상품 현황</td>
+                  <td class="py-2.5 px-3">중도금 집단대출 40% (은행 미확정, 계약 후 협의)<br/>잔금 시 주담대(규제 LTV 40% / 생초 60~70%, 한도 6억·DSR 적용)</td>
+                  <td class="py-2.5 pl-3">GH·우리은행 전용상품 확정(11/26 방문확인):<br/>계약금·보증금 대출불가 / 입주 15% 잔금 최대 40% 대출 / 2회차~ 매회 최대 약 5,600만 대출(마지막 회차 제외), 최대 0.8% 우대금리 협의</td>
+                </tr>
+                <tr>
+                  <td class="py-2.5 pr-3 font-semibold">취득세·부대비용</td>
+                  <td class="py-2.5 px-3">취득가액(분양가+확장+옵션) × 3.3%<br/><span class="text-xs text-[var(--muted-foreground)]">84B 무옵션 기준 약 3,144만 원 추산</span></td>
+                  <td class="py-2.5 pl-3">지분 취득 시점별 분할 납부 + 보증금 전환요율 3.5%(입주 시 ±0.1~0.5%p 변동) 및 추가지분 가산이자 반영</td>
+                </tr>
+                <tr>
+                  <td class="py-2.5 pr-3 font-semibold">전매·거주의무</td>
+                  <td class="py-2.5 px-3">전매제한 3~5년 · 거주의무 5년 (유형별 공고 확인)</td>
+                  <td class="py-2.5 pl-3">전매제한 10년 · 거주의무 5년 (중도 매도 시 GH 승인 및 지분비율 차익 배분)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Salary vs Loan Reference + Pre-contract Checklist -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-bold text-base">연봉별 주담대 가능액 추론 (참고용)</h3>
+              <span class="text-xs px-2 py-0.5 rounded-full border tint-warning font-medium">보통 · 입주자 공유표</span>
+            </div>
+            <p class="text-xs text-[var(--muted-foreground)]">부부합산 세전 연봉 · 금리 5.5% · 30년 만기 단순 DSR 추론치 (실제 실행 시 스트레스 DSR·방공제·LTV·기대출에 따라 달라집니다.)</p>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs">
+              <div class="p-2.5 rounded-lg surface-subtle border border-[var(--card-border)]"><div class="text-[var(--muted-foreground)]">연 5,000만</div><div class="font-bold tabular-nums mt-0.5">약 2.5억</div></div>
+              <div class="p-2.5 rounded-lg surface-subtle border border-[var(--card-border)]"><div class="text-[var(--muted-foreground)]">연 6,000만</div><div class="font-bold tabular-nums mt-0.5">약 3.0억</div></div>
+              <div class="p-2.5 rounded-lg surface-subtle border border-[var(--card-border)]"><div class="text-[var(--muted-foreground)]">연 7,000만</div><div class="font-bold tabular-nums mt-0.5">약 3.5억</div></div>
+              <div class="p-2.5 rounded-lg surface-subtle border border-[var(--card-border)]"><div class="text-[var(--muted-foreground)]">연 8,000만</div><div class="font-bold tabular-nums mt-0.5">약 4.0억</div></div>
+              <div class="p-2.5 rounded-lg surface-subtle border border-[var(--card-border)]"><div class="text-[var(--muted-foreground)]">연 9,000만</div><div class="font-bold tabular-nums mt-0.5">약 4.5억</div></div>
+              <div class="p-2.5 rounded-lg surface-subtle border border-[var(--card-border)]"><div class="text-[var(--muted-foreground)]">연 1.0억</div><div class="font-bold tabular-nums mt-0.5">약 5.0억</div></div>
+              <div class="p-2.5 rounded-lg surface-subtle border border-[var(--card-border)]"><div class="text-[var(--muted-foreground)]">연 1.1억</div><div class="font-bold tabular-nums mt-0.5">약 5.5억</div></div>
+              <div class="p-2.5 rounded-lg surface-subtle border border-[var(--card-border)]"><div class="text-[var(--muted-foreground)]">연 1.2억</div><div class="font-bold tabular-nums mt-0.5">약 6.0억</div></div>
+            </div>
+            <p class="text-xs text-[var(--muted-foreground)]">출처: 입주예정자 공유 자료(11/23). 단기 계약금 마련 시 청약통장·예적금·보험 담보대출(신용대출 대비 저금리) 활용 팁 다수 공유됨.</p>
+          </div>
+
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-3">
+            <h3 class="font-bold text-base">계약 전 필수 자금·행정 체크리스트</h3>
+            <div class="space-y-2 text-xs sm:text-sm" id="finance-checklist">
+              <label class="flex items-start gap-2.5 p-2.5 rounded-lg surface-subtle border border-[var(--card-border)] cursor-pointer">
+                <input type="checkbox" class="mt-0.5 accent-[var(--primary)]" />
+                <span><strong class="font-semibold">청약통장 해지 보류 확인</strong> — 부적격 시 통장 부활 대비 계약 확정 전 유지. 정책대출(디딤돌·신생아 특례) 예정 시 <strong class="text-[var(--error)]">2026년 규정상 해지하면 우대금리(0.3~0.5%p) 불가</strong>하므로 대출 종료까지 유지 검토.</span>
+              </label>
+              <label class="flex items-start gap-2.5 p-2.5 rounded-lg surface-subtle border border-[var(--card-border)] cursor-pointer">
+                <input type="checkbox" class="mt-0.5 accent-[var(--primary)]" />
+                <span><strong class="font-semibold">59㎡ 가족 증여·지원금 입금 시점</strong> — 금융자산 조회 시점이 미정이므로 자격심사 확정 후 또는 계약금 납부 1~2일 전 입금 권장.</span>
+              </label>
+              <label class="flex items-start gap-2.5 p-2.5 rounded-lg surface-subtle border border-[var(--card-border)] cursor-pointer">
+                <input type="checkbox" class="mt-0.5 accent-[var(--primary)]" />
+                <span><strong class="font-semibold">계약 당일 준비 자금</strong> — 분양가 10% 계약금 + 발코니 확장 계약금 20% (유상옵션 계약금은 추후 2월경 별도 일정).</span>
+              </label>
+              <label class="flex items-start gap-2.5 p-2.5 rounded-lg surface-subtle border border-[var(--card-border)] cursor-pointer">
+                <input type="checkbox" class="mt-0.5 accent-[var(--primary)]" />
+                <span><strong class="font-semibold">기존 전세대출(버팀목·신생아)</strong> — 당첨만으로 회수되지 않으며, 2029년 입주·소유권 이전 시점에 보증금 돌려받아 상환.</span>
+              </label>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sub-tab 3: 학군·보육·생활꿀팁 -->
+      <div id="info-living" class="info-subpanel hidden space-y-4">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-bold text-base">초·중학교 배정 및 인접 사립초</h3>
+              <span class="text-xs px-2 py-0.5 rounded-full border tint-success font-medium">높음 · 학구도서비스 확인</span>
+            </div>
+            <div class="space-y-2.5 text-xs sm:text-sm">
+              <div class="p-3 rounded-lg surface-subtle border border-[var(--card-border)] space-y-1">
+                <div class="font-semibold flex items-center justify-between">
+                  <span>공립 초등학교: 매원초등학교 배정</span>
+                  <span class="text-xs text-[var(--muted-foreground)]">도보 약 15분</span>
+                </div>
+                <p class="text-xs text-[var(--muted-foreground)]">학구도안내서비스(<code class="px-1 py-0.5 rounded bg-[var(--background)]">원천동 633</code> 검색) 기준 공식 통학구역. 입주 후 어린 자녀 비중이 높아 <strong class="text-[var(--foreground)]">단지 공동 셔틀버스(25인승 기준 월 5~10만 원 추산)</strong> 및 통학 안전 대책이 입예협 핵심 안건으로 논의 중.</p>
+              </div>
+              <div class="p-3 rounded-lg surface-subtle border border-[var(--card-border)] space-y-1">
+                <div class="font-semibold">중학교: 광교중학군 (전부 남녀공학)</div>
+                <p class="text-xs text-[var(--muted-foreground)]">광교중 · 광교호수중 · 수원다산중 · 연무중 · 이의중. 2028년 광교 지역 중학교 신설 개교 이후 원거리 배정 방식 재점검 예정.</p>
+              </div>
+              <div class="p-3 rounded-lg surface-subtle border border-[var(--card-border)] space-y-1.5">
+                <div class="font-semibold">단지 바로 옆 사립초등학교 2곳</div>
+                <ul class="text-xs text-[var(--muted-foreground)] space-y-1 list-disc pl-4">
+                  <li><strong class="text-[var(--foreground)]">소화초 (천주교 재단)</strong>: 신부 추천 50% + 지역우선 추첨 50%. 입주자 조사 기준 연간 교육비 약 1,049~1,133만 원(수업료 871만+방과후 2~3개, 입학금 100만 별도, 6년 약 6,300~6,800만 원).</li>
+                  <li><strong class="text-[var(--foreground)]">중앙기독초 (기독교 재단)</strong>: 원천침례교회 교인 자녀 90% + 타교회 추첨 10%. 부설 유치원 연계 입학 논의 있음.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-bold text-base">보육·유치원 & 주변 육아·의료 인프라</h3>
+              <span class="text-xs px-2 py-0.5 rounded-full border tint-warning font-medium">보통 · 인근 거주자 후기</span>
+            </div>
+            <div class="space-y-2.5 text-xs sm:text-sm">
+              <div class="p-3 rounded-lg surface-subtle border border-[var(--card-border)] space-y-1">
+                <div class="font-semibold">어린이집 (광교 인근 인기원)</div>
+                <ul class="text-xs text-[var(--muted-foreground)] space-y-1 list-disc pl-4">
+                  <li><strong class="text-[var(--foreground)]">단지 내 국공립(시립) 어린이집</strong>: 500세대 이상 의무 설치 예정(경쟁 치열 예상).</li>
+                  <li><strong class="text-[var(--foreground)]">아띠숲</strong>(자연앤자이 1단지, 만0~4세, 따뜻한 분위기), <strong class="text-[var(--foreground)]">물댄동산</strong>(자이 3단지, 만2세~), <strong class="text-[var(--foreground)]">중흥어린이집</strong>(시립, 시설·특활 우수), <strong class="text-[var(--foreground)]">자올어린이집</strong>(자이힐스, 만3~5세 학습·활동 풍부).</li>
+                </ul>
+              </div>
+              <div class="p-3 rounded-lg surface-subtle border border-[var(--card-border)] space-y-1">
+                <div class="font-semibold">주변 추천 유치원</div>
+                <p class="text-xs text-[var(--muted-foreground)]"><strong class="text-[var(--foreground)]">해들</strong>(도보 등하원 가능·레지오 교육), <strong class="text-[var(--foreground)]">아이미래</strong>(흥덕지구 셔틀·주입식), <strong class="text-[var(--foreground)]">프렌즈</strong>(흥덕지구 셔틀·영어특화), 아주대 인근 <strong class="text-[var(--foreground)]">학촌/배학</strong>, <strong class="text-[var(--foreground)]">노블카운티 체능유치원</strong> 등.</p>
+              </div>
+              <div class="p-3 rounded-lg surface-subtle border border-[var(--card-border)] space-y-1">
+                <div class="font-semibold">육아·의료·여가 생활권</div>
+                <ul class="text-xs text-[var(--muted-foreground)] space-y-1 list-disc pl-4">
+                  <li><strong class="text-[var(--foreground)]">장난감도서관 원천점</strong>: 단지 바로 옆(월드컵로150번길 33 캠코 1층, 연회비 1만 원).</li>
+                  <li><strong class="text-[var(--foreground)]">의료</strong>: 상급종합병원 <strong class="text-[var(--foreground)]">아주대병원</strong> 및 아주대요양병원 인접, 소아과는 에덴메디(2과)·롯데마트 2층 소아과 추천.</li>
+                  <li><strong class="text-[var(--foreground)]">공원·도서관</strong>: 단지 뒤 사색공원, 도보권 광교호수공원·갤러리아·경기도서관.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 임장 주차 꿀팁 -->
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-2.5">
+          <div class="flex items-center justify-between gap-2">
+            <h3 class="font-bold text-base">주말 단지 임장 & 광교 나들이 주차 꿀팁</h3>
+            <span class="text-xs px-2 py-0.5 rounded-full border tint-primary font-medium">양호 · 운영진/거주자 안내</span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 text-xs">
+            <div class="p-3 rounded-lg surface-subtle border border-[var(--card-border)]">
+              <div class="font-semibold text-[var(--primary)]">단지 임장 무료주차</div>
+              <div class="mt-1 font-medium">네비: '원천동 614' 검색</div>
+              <div class="text-[var(--muted-foreground)] mt-0.5">주말 무료 공영주차장 · 신호등 건너면 바로 A17 단지 (최근 방문객 많아 만차 주의)</div>
+            </div>
+            <div class="p-3 rounded-lg surface-subtle border border-[var(--card-border)]">
+              <div class="font-semibold">법조타운 · 신대호수</div>
+              <div class="mt-1 font-medium">법원 주차장 / 앞 갓길</div>
+              <div class="text-[var(--muted-foreground)] mt-0.5">주말 법원 무료주차 활용 후 광교중앙공원·신대호수 산책</div>
+            </div>
+            <div class="p-3 rounded-lg surface-subtle border border-[var(--card-border)]">
+              <div class="font-semibold">원천호수 동편/남단</div>
+              <div class="mt-1 font-medium">광교푸른숲도서관 · 앨리웨이</div>
+              <div class="text-[var(--muted-foreground)] mt-0.5">호수공원 산책 및 카페거리 접근 용이</div>
+            </div>
+            <div class="p-3 rounded-lg surface-subtle border border-[var(--card-border)]">
+              <div class="font-semibold">광교중앙역 방면</div>
+              <div class="mt-1 font-medium">경기도청 · 도교육청 행정타운</div>
+              <div class="text-[var(--muted-foreground)] mt-0.5">주말 행정타운 주차 후 갤러리아·경기도서관 이용</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sub-tab 4: 교통·호재·입예협 -->
+      <div id="info-traffic" class="info-subpanel hidden space-y-4">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-bold text-base">철도·도로·버스·셔틀 교통 현황</h3>
+              <span class="text-xs px-2 py-0.5 rounded-full border tint-primary font-medium">확정 vs 미확정 구분</span>
+            </div>
+            <div class="space-y-2.5 text-xs sm:text-sm">
+              <div class="p-3 rounded-lg border tint-success">
+                <div class="font-semibold">확정 교통: 동탄인덕원선(인동선) 2029년경 개통 맞물림</div>
+                <p class="text-xs mt-1 text-[var(--foreground)]"><strong>원천역(110정거장)</strong> 및 <strong>아주대삼거리역</strong> 공사 진행 중. 앞동 기준 아주대삼거리역이 도보 1분가량 더 가깝다는 지도 체크 다수. 월드컵경기장역(신분당선 연장 환승) 연계.</p>
+              </div>
+              <div class="p-3 rounded-lg surface-subtle border border-[var(--card-border)]">
+                <div class="font-semibold">도로망 & 버스 · 직행</div>
+                <p class="text-xs text-[var(--muted-foreground)] mt-1">단지 앞 법원로 지하차도 → 상현~하동간 도로 → <strong class="text-[var(--foreground)]">광교·상현IC → 용인서울고속도로</strong>로 판교·강남 자차 진입 우수. 소화초 앞 강남역 직행버스 운행, 광교중앙역(신분당선) 버스 환승 이용.</p>
+              </div>
+              <div class="p-3 rounded-lg surface-subtle border border-[var(--card-border)]">
+                <div class="font-semibold">삼성전자·SK하이닉스 셔틀 ('셔세권' 논의)</div>
+                <p class="text-xs text-[var(--muted-foreground)] mt-1">정류장 위치: 호반 1002동 정문 앞 / 남부경찰서 앞. 단지 정문 기준 직선 250~300m로 도보 5~10분 소요(횡단보도·동 위치에 따라 체감 차이 존재).</p>
+              </div>
+              <div class="p-3 rounded-lg border tint-error">
+                <div class="font-semibold">장기 기대 호재 (미확정): 경기남부광역철도(경남광)</div>
+                <p class="text-xs mt-1 text-[var(--foreground)]">제5차 국가철도망 구축계획 반영 여부가 핵심. 성남·용인·수원·화성 지자체가 적극 추진 중이나 <strong>노선·역사(아주대삼거리역/법원사거리역/원천역 등)는 미확정</strong>이며 개통은 2040년 이후 장기 관점으로 접근 권장.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-bold text-base">입주예정자협의회(입예협) 주요 추진 예정 안건</h3>
+              <span class="text-xs px-2 py-0.5 rounded-full border tint-warning font-medium">보통 · 입주자 공동 논의</span>
+            </div>
+            <p class="text-xs text-[var(--muted-foreground)]">정당계약 완료 후 입예협이 정식 구성되면 GH·동부건설·수원시·교육청에 공식 의견 제출 예정인 핵심 안건들입니다.</p>
+            <ol class="space-y-2.5 text-xs sm:text-sm">
+              <li class="p-3 rounded-lg surface-subtle border border-[var(--card-border)]">
+                <div class="font-semibold">1. 도로명 주소 '광교중앙로' 부여 요청</div>
+                <p class="text-xs text-[var(--muted-foreground)] mt-0.5">아직 주소 미확정. 정문이 월드컵로 방향이나 인접 소화초는 '광교중앙로', 호반은 출입구와 무관하게 '광교호수공원로' 사용 사례 있음 → 소유자(GH/동부건설) 신청 전 입주민 서명으로 광교중앙로 추진.</p>
+              </li>
+              <li class="p-3 rounded-lg surface-subtle border border-[var(--card-border)]">
+                <div class="font-semibold">2. 초등 통학 안전 & 국토지리정보원 부지 개발 대응</div>
+                <p class="text-xs text-[var(--muted-foreground)] mt-0.5">매원초 등하교 셔틀버스 수요조사·운영 검토, 안심통학로 민원. 인접 국토지리정보원 부지는 '경위도 중심점' 보존 및 기존 임대주택 추진 이력이 있어 초등학교 신설 가능성은 낮게 보이나 복합개발·생활 인프라 확충 지속 건의.</p>
+              </li>
+              <li class="p-3 rounded-lg surface-subtle border border-[var(--card-border)]">
+                <div class="font-semibold">3. 단지 보안·시공 품질 점검</div>
+                <p class="text-xs text-[var(--muted-foreground)] mt-0.5">1702동 앞 외부 엘리베이터 무단 통행·관리비 방지, 층간소음 등급(민간사업자 공고 1/2등급 vs 성능보고서 차이 GH 질의 중), 세대 내 부족 콘센트(드레스룸·다용도실 등) 추가 요청, 버스 정류장·노선 확충.</p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sub-tab 5: 주변 맛집·카페 -->
+      <div id="info-food" class="info-subpanel hidden space-y-4">
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-3">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div>
+              <h3 class="font-bold text-base">입주예정자 추천 주변 맛집·카페 지도</h3>
+              <p class="text-xs text-[var(--muted-foreground)] mt-0.5">카카오톡 대화에서 지역 거주자·입주예정자들이 직접 추천하고 실방문 후기까지 공유한 식당·베이커리·카페 20곳을 권역별로 모았습니다.</p>
+            </div>
+            <span class="self-start sm:self-center shrink-0 text-xs px-2.5 py-0.5 rounded-full border tint-warning font-medium">입주자 추천·실방문 후기</span>
+          </div>
+
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 pt-2 border-t border-[var(--card-border)]">
+            <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5" id="food-zone-pills" role="group" aria-label="맛집 권역 필터">
+              <!-- Populated by JS -->
+            </div>
+            <div class="relative sm:w-60 shrink-0">
+              <svg class="w-3.5 h-3.5 text-[var(--muted-foreground)] absolute left-2.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 105.25 5.25a7.5 7.5 0 0011.4 11.4z"/></svg>
+              <input id="food-search" type="search" placeholder="가게명·메뉴 검색 (예: 갈비, 돈까스, 빵)..." class="w-full pl-8 pr-3 py-1.5 text-xs rounded-lg bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] placeholder:text-[var(--muted-foreground)] focus:outline-none focus:border-[var(--primary)]" />
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3" id="food-grid">
+          <!-- Populated by JS -->
+        </div>
+
+        <div id="food-empty" class="hidden bg-[var(--card)] border border-[var(--border)] rounded-xl p-8 text-center text-xs text-[var(--muted-foreground)]">
+          조건에 맞는 맛집이 없습니다. 다른 권역을 선택하거나 검색어를 지워보세요.
+        </div>
+
+        <!-- 장보기·상권·생활 꿀팁 -->
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-3">
+          <h3 class="font-bold text-base">함께 나온 장보기 마트·상권·생활 꿀팁</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 text-xs">
+            <div class="p-3 rounded-lg surface-subtle border border-[var(--card-border)] space-y-1">
+              <div class="font-semibold text-[var(--primary)]">도보·근거리 마트</div>
+              <p class="text-[var(--muted-foreground)] leading-relaxed">도보권은 레이크시티 <strong class="text-[var(--foreground)]">GS프레쉬</strong>, 중흥 대형 <strong class="text-[var(--foreground)]">농민마트</strong>, 과일 당도 좋은 <strong class="text-[var(--foreground)]">광교 롯데마트</strong>, 차량 이동 <strong class="text-[var(--foreground)]">이마트</strong> 활용.</p>
+            </div>
+            <div class="p-3 rounded-lg surface-subtle border border-[var(--card-border)] space-y-1">
+              <div class="font-semibold">길 건너 아주대 상권</div>
+              <p class="text-[var(--muted-foreground)] leading-relaxed">대학가라 물가가 합리적(연어덮밥 8,900원·뼈해장국 1만 원대 등)이며 다이소·분식·카페 밀집. 1709동 앞 소규모 근린상가는 편의점·저가커피 예상.</p>
+            </div>
+            <div class="p-3 rounded-lg surface-subtle border border-[var(--card-border)] space-y-1">
+              <div class="font-semibold">수원컨벤션센터 메가쇼</div>
+              <p class="text-[var(--muted-foreground)] leading-relaxed">사전등록 시 무료입장 가능한 키친·푸드 박람회. 입주자 추천: <strong class="text-[var(--foreground)]">지리산처럼 들기름막국수</strong>, <strong class="text-[var(--foreground)]">보물섬 떡꼬치</strong>(아이용 츄러스 가루소스).</p>
+            </div>
+            <div class="p-3 rounded-lg surface-subtle border border-[var(--card-border)] space-y-1">
+              <div class="font-semibold">온누리·가성비 자동세차</div>
+              <p class="text-[var(--muted-foreground)] leading-relaxed">집 앞 <strong class="text-[var(--foreground)]">신라갈비 온누리상품권</strong> 결제 가능(카드 등록 시 실적 인정). 창룡대로 <strong class="text-[var(--foreground)]">SK 대호주유소</strong>는 주유 없이도 자동세차·물기제거 가능해 전기차주 추천.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sub-tab 6: 유용한 링크 모음 -->
+      <div id="info-links" class="info-subpanel hidden space-y-4">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3" id="links-grid">
+          <!-- Populated by JS -->
+        </div>
+        <p class="text-xs text-[var(--muted-foreground)] px-1">※ 모든 링크는 입주자 모임 카카오톡 대화에서 직접 공유된 URL입니다. 외부 사이트 정책에 따라 로그인(네이버 카페 등)이 필요하거나 주소가 변경될 수 있습니다.</p>
+      </div>
+    </section>
+
+    <!-- ==================== MENU 3: ANALYSIS REPORT & CREDIBILITY ==================== -->
+    <section id="panel-report" class="hidden space-y-5">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-6 space-y-4">
+        <div class="space-y-1">
+          <h2 class="text-xl sm:text-2xl font-bold tracking-tight">카카오톡 대화 분석 리포트 & 신뢰도 산정 기준</h2>
+          <p class="text-sm text-[var(--muted-foreground)]">이 웹사이트의 모든 FAQ와 생활정보는 아래 실제 대화 로그 데이터를 전수 분석해 추출했습니다.</p>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <div class="p-3.5 rounded-xl surface-subtle border border-[var(--card-border)]">
+            <div class="text-xs text-[var(--muted-foreground)]">분석 기간</div>
+            <div class="font-bold text-base sm:text-lg mt-0.5 tabular-nums">21일간</div>
+            <div class="text-xs text-[var(--muted-foreground)]">2026.11.18 ~ 12.08</div>
+          </div>
+          <div class="p-3.5 rounded-xl surface-subtle border border-[var(--card-border)]">
+            <div class="text-xs text-[var(--muted-foreground)]">유효 메시지 (봇 제외)</div>
+            <div class="font-bold text-base sm:text-lg mt-0.5 tabular-nums">23,236건</div>
+            <div class="text-xs text-[var(--muted-foreground)]">원본 28,119줄</div>
+          </div>
+          <div class="p-3.5 rounded-xl surface-subtle border border-[var(--card-border)]">
+            <div class="text-xs text-[var(--muted-foreground)]">대화 참여자</div>
+            <div class="font-bold text-base sm:text-lg mt-0.5 tabular-nums">365명</div>
+            <div class="text-xs text-[var(--muted-foreground)]">방 인원 523명 기준</div>
+          </div>
+          <div class="p-3.5 rounded-xl surface-subtle border border-[var(--card-border)]">
+            <div class="text-xs text-[var(--muted-foreground)]">공식확인 언급 메시지</div>
+            <div class="font-bold text-base sm:text-lg mt-0.5 tabular-nums">1,096건</div>
+            <div class="text-xs text-[var(--muted-foreground)]">GH·모하·공고·은행 등</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Topic Frequency Bar Chart -->
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h3 class="font-bold text-base">세부 주제별 대화 언급 빈도 (실제 집계)</h3>
+          <span class="text-xs text-[var(--muted-foreground)]">관련 키워드 포함 메시지 건수</span>
+        </div>
+        <div id="topic-bars" class="space-y-2.5">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <!-- 4-Tier Credibility Rubric -->
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-6 space-y-4">
+        <h3 class="font-bold text-base">답변 신뢰도 4단계 평가 기준</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs sm:text-sm">
+          <div class="p-4 rounded-xl border tint-success space-y-1.5">
+            <div class="font-bold flex items-center gap-1.5">
+              <span>●</span> 높음 · 공식 확인
+            </div>
+            <p class="text-[var(--foreground)] text-xs leading-relaxed">GH(경기주택도시공사) 담당자 직접 방문 확인, 입주자모집공고문·주택공급규칙 원문, 견본주택 공식 유선 확인, HUG 서면 답변, 학구도안내서비스 등 1차 공식 출처로 검증된 답변.</p>
+          </div>
+          <div class="p-4 rounded-xl border tint-primary space-y-1.5">
+            <div class="font-bold flex items-center gap-1.5">
+              <span>●</span> 양호 · 현장/기관 확인
+            </div>
+            <p class="text-[var(--foreground)] text-xs leading-relaxed">서류 접수 현장 방문자 복수 교차 확인, 은행 지점·행정복지센터 문의 결과, 커뮤니티 운영진의 공고·현장 검증 정리 등 신뢰도 높은 2차 확인 정보.</p>
+          </div>
+          <div class="p-4 rounded-xl border tint-warning space-y-1.5">
+            <div class="font-bold flex items-center gap-1.5">
+              <span>●</span> 보통 · 입주자 합의/경험
+            </div>
+            <p class="text-[var(--foreground)] text-xs leading-relaxed">인근 거주자·선배 청약자 경험, 다수 입주예정자의 교차 의견 및 시뮬레이션 참고치. 개인의 소득·신용·가족 상황에 따라 달라질 수 있어 참고용으로 활용.</p>
+          </div>
+          <div class="p-4 rounded-xl border tint-error space-y-1.5">
+            <div class="font-bold flex items-center gap-1.5">
+              <span>●</span> 주의 · 미확정/이견 존재
+            </div>
+            <p class="text-[var(--foreground)] text-xs leading-relaxed">견본주택 직원·알바생 간 답변이 엇갈렸거나, 중도금 협약은행·철도 노선·정책대출 심사 기준 등이 아직 확정되지 않은 사안. <strong>반드시 공식 공지·기관 재확인 필요.</strong></p>
+          </div>
+        </div>
+        <div class="p-3.5 rounded-lg surface-subtle border border-[var(--card-border)] text-xs text-[var(--muted-foreground)] leading-relaxed">
+          <strong class="text-[var(--foreground)]">안내 및 면책:</strong> 본 사이트는 2026년 11월 18일 ~ 12월 8일 사이의 입주자 모임 카카오톡 대화 내용을 구조화한 참고 가이드이며, 개인정보 보호를 위해 모든 발화자 닉네임·동 번호를 익명화하고 검색엔진 노출 차단(noindex)을 적용했습니다. 이후 GH의 공식 변경 공고, 금융당국 대출 규제 변화, 세법 개정에 따라 내용이 달라질 수 있으므로 계약·대출·세무 의사결정 전 반드시 공식 모집공고문 및 담당 기관(GH·은행·세무사)을 통해 최종 확인하시기 바랍니다.
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Credibility Modal -->
+  <div id="cred-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4" style="background-color: rgba(0,0,0,0.55);" role="dialog" aria-modal="true" aria-labelledby="cred-modal-title">
+    <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl max-w-lg w-full p-5 space-y-4 shadow-xl">
+      <div class="flex items-center justify-between gap-2">
+        <h3 id="cred-modal-title" class="font-bold text-base">답변 신뢰도 표기 기준</h3>
+        <button id="cred-modal-close" type="button" class="text-xs px-2 py-1 rounded hover:bg-[var(--secondary)] text-[var(--muted-foreground)] cursor-pointer">닫기 ✕</button>
+      </div>
+      <div class="space-y-2.5 text-xs">
+        <div class="p-3 rounded-lg border tint-success"><strong>높음 · 공식 확인</strong> — GH 담당자 직접 문의, 모집공고문·법령 원문, 견본주택 공식 확인, HUG 서면 답변</div>
+        <div class="p-3 rounded-lg border tint-primary"><strong>양호 · 현장/기관 확인</strong> — 서류접수 현장 복수 검증, 은행·주민센터 확인, 운영진 정리</div>
+        <div class="p-3 rounded-lg border tint-warning"><strong>보통 · 입주자 합의/경험</strong> — 인근 거주자 실경험, 다수 입주자 합의, 참고 계산식</div>
+        <div class="p-3 rounded-lg border tint-error"><strong>주의 · 미확정/이견</strong> — 상담원별 안내 상이 또는 은행·정책 미확정 → 공식 재확인 필수</div>
+      </div>
+      <div class="flex justify-end">
+        <button id="cred-modal-ok" type="button" class="px-4 py-1.5 text-xs font-medium rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] cursor-pointer">확인</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Copy Toast -->
+  <div id="toast" class="hidden fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-4 py-2 rounded-full bg-[var(--foreground)] text-[var(--background)] text-xs font-medium shadow-lg">
+    클립보드에 복사되었습니다.
+  </div>
+
+  <script>
+    // ==================== DATA (100% Grounded in Chat Analysis) ====================
+    const CRED_META = {
+      high:    { label: '높음 · 공식 확인',   short: '공식 확인',   cls: 'tint-success', rank: 4 },
+      good:    { label: '양호 · 현장/기관',   short: '현장/기관',   cls: 'tint-primary', rank: 3 },
+      medium:  { label: '보통 · 입주자 합의', short: '입주자 합의', cls: 'tint-warning', rank: 2 },
+      caution: { label: '주의 · 미확정/이견', short: '미확정/주의', cls: 'tint-error',   rank: 1 }
+    };
+
+    const CATEGORIES = [
+      { id: 'all',      label: '전체' },
+      { id: 'docs',     label: '서류·자격심사' },
+      { id: 'contract', label: '계약·옵션' },
+      { id: 'loan',     label: '대출·자금·세금' },
+      { id: 'share59',  label: '지분적립형 59㎡' },
+      { id: 'living',   label: '학군·교통·단지' }
+    ];
+
+    const FAQS = [
+      {
+        id: 'faq-1',
+        category: 'docs',
+        unit: '공통',
+        credibility: 'high',
+        freq: 118,
+        q: '신생아 특공 아동수당·부모급여 수령내역은 은행 방문 필수인가요? 생년월일 미표기·마스킹은 괜찮나요?',
+        summary: '앱 캡처본은 불인정이며 발급번호·직인이 포함된 은행 거래내역서와 통장사본이 필요합니다. 생년월일이 안 나오면 예금잔액증명서 등으로 보완하세요.',
+        answer: [
+          '<strong>제출 대상</strong>: 출산특례(신생아 특공 등) 해당자만 준비합니다. (일반 신혼특공·출산특례 미사용자는 불필요 — 모하 유선 확인)',
+          '<strong>필수 서류 3종</strong>: ① 사회보장급여 결정통지서(신청 행정복지센터 발급), ② 아동수당 또는 부모급여 수령내역(자녀 생년월일~현재 전체 기간, 누락 월 없는지 확인), ③ 수령 계좌 통장사본.',
+          '<strong>은행 직인·앱 출력</strong>: 모바일 단순 화면 캡처는 불가합니다. 은행 영업점 방문 발급이 가장 안전하며, 앱 PDF 출력본도 지점과 동일 양식임을 확인받고 접수 통과한 사례가 있으나 현장 판단에 따라 다를 수 있습니다.',
+          '<strong>생년월일 미표기 대처</strong>: 은행 거래내역서에 예금주 생년월일이 출력되지 않으면, 계좌번호와 주민등록번호(생년월일)가 함께 나오는 <strong>예금잔액증명서</strong> 등을 추가 지참하라고 모하에서 안내했습니다.',
+          '<strong>특이사항</strong>: 태아 당첨자는 임신확인서가 아닌 <strong>임신진단서</strong>가 필수입니다. 행정복지센터 결정통지서의 주민번호 마스킹이나 신청인(아빠/아기) 표기 차이는 현장 확인 후 정상 접수되었습니다. (아동수당 입금명칭이 \'○○구청아동복지과\'로 다르게 찍혀 누락되지 않게 전체 조회 필수)'
+        ],
+        sources: [
+          { type: '공식 유선 확인', who: '입주예정자 복수(유선 확인)', date: '11/18~20', note: '견본주택 유선 문의: 출산특례 대상자 한정, 생년월일 미기재 시 추가 증명서류 보완, 첫째+둘째 모두 지참 권장' },
+          { type: '현장 접수 확인', who: '서류 접수 방문 입주예정자 다수', date: '11/19~20', note: '태아 임신진단서 필수(보완서류 예약없이 제출 가능), 주민센터 마스킹 통지서 정상 접수' }
+        ],
+        caution: '초본·출입국사실증명서 등 주민센터 서류는 반드시 <strong>주민번호 뒷자리 전체 공개</strong>로 발급해야 재방문을 피할 수 있습니다.'
+      },
+      {
+        id: 'faq-2',
+        category: 'docs',
+        unit: '공통',
+        credibility: 'high',
+        freq: 43,
+        q: '부부가 84㎡와 59㎡에 동시(중복) 당첨됐습니다. 59㎡는 자동 무효인가요, 방문해야 하나요?',
+        summary: '발표일이 달라(84: 11/17, 59: 11/18) 선발표된 84㎡가 유효하고 59㎡는 부적격 처리됩니다. 59㎡ 당첨자도 서류를 내고 통장 부활 요청서를 작성해야 합니다.',
+        answer: [
+          '<strong>유효 당첨 기준</strong>: 동일 발표일 중복당첨은 접수시간이 빠른 건만 인정(후접수 무효)되지만, 광교 A17은 <strong>84㎡(11/17)와 59㎡(11/18)의 발표일이 다르므로</strong> 먼저 발표된 84㎡가 유효하고 59㎡는 부적격(재당첨 제한 10년·수도권 청약제한 1년)으로 정리됩니다.',
+          '<strong>방문·서류 필요 여부</strong>: 초기에 "무시하라"는 혼선 안내가 있었으나, 재확인 결과 <strong>59㎡ 무효예정자도 서류를 지참해 부적격 사유서 및 청약통장 부활 요청서를 작성</strong>해야 통장을 살릴 수 있습니다.',
+          '<strong>준비 서류(본인 방문 시)</strong>: 무효예정자 기준 신분증, 주민등록등본(전체포함), 가족관계증명서(상세).',
+          '<strong>대리 방문 시 추가 서류</strong>: 대리인 신분증, 배우자 신분증, 배우자 본인발급 인감증명서, 배우자 인감도장(현장 위임장 날인).'
+        ],
+        sources: [
+          { type: '법령·공고문', who: '주택공급에 관한 규칙 제55조의2', date: '11/19', note: '동일 발표일 중복당첨 무효처리 규정 및 발표일 상이 시 선당첨 인정 기준' },
+          { type: '공식 유선 확인', who: '부부 중복당첨 입주예정자 복수', date: '11/19', note: '견본주택 유선 재확인: 부적격 사유서·계좌부활요청서 작성 및 대리방문 인감 서류 일체 안내' }
+        ],
+        caution: '부적격 통보를 기다리지 않고 임의로 포기 처리하거나 서류를 미제출할 경우 통장 부활 여부가 달라질 수 있으므로 반드시 모델하우스에 처리 사유를 확인하세요.'
+      },
+      {
+        id: 'faq-3',
+        category: 'docs',
+        unit: '공통',
+        credibility: 'good',
+        freq: 88,
+        q: '소득·자산 심사는 언제, 어느 시점 자료로 조회하나요? (근로자·개인사업자·기타소득·육아휴직)',
+        summary: 'GH가 사회보장정보시스템으로 직접 조회합니다. 근로자는 건보 보수월액(세전·2025년 귀속 반영), 개인사업자는 소득금액 기준이나 정확한 자산 조회 기준월은 비공개입니다.',
+        answer: [
+          '<strong>조회 주체·방식</strong>: 당첨자가 소득 서류를 별도 제출하지 않더라도 동의서를 바탕으로 GH가 한국사회보장정보원 시스템으로 직접 조회합니다.',
+          '<strong>근로소득자</strong>: 세전 기준이며 우선순위에 따라 2026년 건강보험 보수월액(통상 2025년 총급여 ÷ 12 반영)을 우선 조회합니다. (12/4 031 유선 확인)',
+          '<strong>개인사업자·기타소득</strong>: 매출이 아닌 필요경비 제외 <strong>소득금액</strong> 기준(전년도 종합소득세 귀속분 기준)으로 산정됩니다. 단순 통장 입출금(매출)이 곧바로 소득으로 잡히지는 않으나, 59㎡는 통장 잔액이 금융자산으로 잡힐 수 있습니다.',
+          '<strong>무직·실업급여·육아휴직</strong>: 모집공고일 현재 무직이면 외벌이(소득 0)로 보나 실업급여 수령액은 소득에 합산됩니다. 육아휴직자는 휴직 직전 소득을 보며, 단순 체크박스 오기재라도 실제 적격 기준 충족 시 소명 통과 가능합니다.'
+        ],
+        sources: [
+          { type: '공식 유선 확인', who: '입주예정자 복수(031 유선 문의)', date: '12/1~12/4', note: '견본주택(031) 문의: 근로자 세전/사업자 소득금액 기준, 공고일 무직 외벌이 판정' },
+          { type: '공고문·세법 확인', who: '커뮤니티 운영진·입주예정자·예비당첨자', date: '11/23~12/3', note: '건보 보수월액 산정 구조 및 기타소득 간이지급명세서 필요경비 제외 소명 방법' }
+        ],
+        caution: 'GH의 실제 조회 요청일(통상 요청일로부터 직전 3개월 말일 기준)은 상담사도 정확히 알지 못합니다. 연 2,000만 원 이하 분리과세 이자·배당소득 반영 여부는 소명 단계에서 최종 확인이 필요합니다.'
+      },
+      {
+        id: 'faq-4',
+        category: 'docs',
+        unit: '59㎡ 지분적립형',
+        credibility: 'high',
+        freq: 126,
+        q: '59㎡(지분적립형)만 추가로 내야 하는 서류와 계약 전 증여·주식 매도 시 주의점은?',
+        summary: '59㎡는 금융자산 포함 총자산 3억 6,200만 원을 심사하므로 금융자산 동의서·자산보유현황·확정일자 임대차계약서가 필수이며, 심사 확정 전 큰돈 입금에 주의해야 합니다.',
+        answer: [
+          '<strong>59㎡ 추가 필수 서류</strong>: ① 금융자산 정보 제공 동의서, ② 자산보유현황(임대차보증금은 대출 포함 계약서 총액 기재, 부채는 자동 차감), ③ <strong>확정일자가 포함된 임대차계약서</strong>.',
+          '<strong>84㎡와의 핵심 차이</strong>: 84㎡는 부동산(건물+토지)과 자동차가액만 심사하므로 현금·증여와 무관하지만, <strong>59㎡는 예금·주식·IRP·ISA·개인연금 등 금융자산까지 모두 합산해 총자산 3억 6,200만 원 이하</strong>여야 합니다. (단, 퇴직연금 DB/DC형은 개인 임의 처분 불가 자산으로 제외)',
+          '<strong>계약금 증여 타이밍</strong>: 공고문상 GH가 사회보장정보시스템으로 조회한 변동 총자산을 당사자 자산으로 간주하므로, 59㎡ 당첨자가 가족에게 계약금을 증여받는다면 <strong>자격심사 통과 후(계약금 납부 1~2일 전)</strong> 입금받는 것이 안전합니다.'
+        ],
+        sources: [
+          { type: '공고문·모하 확인', who: '커뮤니티 운영진·59㎡ 당첨자 복수', date: '11/19~11/26', note: '59㎡ 신혼·신생아 특공 공통 추가서류, 총자산 3.62억 기준 및 증여 시점 안내' },
+          { type: '유선 확인', who: '59㎡ 당첨 입주예정자', date: '12/1', note: '견본주택 문의: 가족 지원금이 계좌에 일찍 입금될 경우 자산 조회 반영 가능성 경고' }
+        ],
+        caution: '청년 서류접수 등 부모님과 세대 분리된 경우 금융정보제공동의서 대상(동일 세대원 기준)을 현장에서 반드시 확인하세요.'
+      },
+      {
+        id: 'faq-5',
+        category: 'docs',
+        unit: '공통',
+        credibility: 'good',
+        freq: 229,
+        q: '서류 제출 후 아무 연락이 없으면 통과인가요? 부적격 통보와 소명 기간은 언제인가요?',
+        summary: '서류 단순 미비는 보통 당일~1주 내 전화가 오며, GH 소득·자산 심사 통과 시 대표번호로 계약 안내 문자가, 부적격 시 031/휴대폰으로 7일간 소명 안내가 옵니다.',
+        answer: [
+          '<strong>1차 모하 서류 검토</strong>: 서류 누락·주민번호 마스킹 등 단순 미비 사항은 접수 당일~1주 이내에 연락이 오며, 보완서류는 예약 없이 방문 제출 가능합니다.',
+          '<strong>2차 GH 소득·자산 심사</strong>: 1차 검토 후 GH로 서류가 이관되어 사회보장정보시스템 조회(약 4~6주 소요)를 거칩니다.',
+          '<strong>예상 통보 시점</strong>: 84㎡는 12월 21일 정당계약 전(12월 둘째 주 전후) 소명·계약 안내 예상, <strong>59㎡는 최초 도입 제도라 심사가 약 1달 늦어 2027년 1월 중순 전후</strong> 결과 안내 예정입니다.',
+          '<strong>연락 방식</strong>: 부적격·소명 필요 시 031 지역번호나 담당 상담사 휴대폰으로 개별 연락이 오며, 무사 통과 시 당첨 안내 때처럼 대표번호로 계약 방문예약 문자가 발송됩니다.'
+        ],
+        sources: [
+          { type: '공식 유선 확인', who: '입주예정자 복수(031 유선 문의)', date: '11/26~12/4', note: '견본주택(031) 유선 확인: 1차 모하→2차 GH 이관 절차, 59형 1월 중순 안내 및 연락 방식 확인' },
+          { type: '현장 안내', who: '현장 서류접수 입주예정자 복수', date: '11/22~11/25', note: '서류 미비 당일 연락 경험 및 부적격 시 최소 7일 소명기간 부여 안내' }
+        ],
+        caution: '타 단지 사례상 소명기간 종료 직후 정당계약이 시작되어 촉박할 수 있으므로, 소득·자산이 경계선이라면 건보 보수월액·간이지급명세서 등 소명 자료를 미리 파악해 두는 것이 안전합니다.'
+      },
+      {
+        id: 'faq-6',
+        category: 'docs',
+        unit: '공통',
+        credibility: 'high',
+        freq: 52,
+        q: '당첨 후 입주(2029년)까지 연봉이 오르거나 혼인신고·부모님 주택 보유 시 부적격이 되나요?',
+        summary: '소득 심사는 서류접수 후 1회만 진행하며 입주 시 연봉 상승은 무관합니다. 등본이 분리된 부모님의 주택 소유도 본인 무주택 자격에 영향이 없습니다.',
+        answer: [
+          '<strong>입주 시 소득 재심사 없음</strong>: 공고문상 소득은 당첨자 서류접수 후 1회만 조사하며, 입주 시점 재심사 조항은 없습니다. 입주 전 연봉이 오르는 것은 오히려 잔금대출 DSR 한도에 유리합니다. (입주 시까지 유지해야 하는 요건은 임신·출산 증명, 입양 유지 등)',
+          '<strong>분리 세대 부모님 주택</strong>: 부모님과 주민등록등본이 분리되어 있다면 부모님이 주택을 소유해도 본인 무주택 자격에 영향을 주지 않습니다. (동일 등본 합가 시에는 영향 있음)',
+          '<strong>혼인 전 배우자 매도 이력</strong>: 혼인신고 전에 배우자가 주택을 매도했다면 무주택 기간 산정에 영향이 없으며, 요청 시 매도 등기부등본으로 소명할 수 있습니다.'
+        ],
+        sources: [
+          { type: '공고문 확인', who: '입주예정자(공고문 대조)', date: '11/27', note: '모집공고문 원문 대조: 소득 1회 조사, 입주 시 재심사는 공공임대(행복주택) 기준임을 확인' },
+          { type: '현장 소명·정리', who: '커뮤니티 운영진·소명 경험 입주예정자', date: '11/23~11/24', note: '분리세대 부모님 주택 무관 안내 및 혼인 전 배우자 매도 주택 등기 제출 소명 완료 사례' }
+        ],
+        caution: '단, 모집공고일 이후 혼인신고 시점이나 당첨 후 타 주택 취득 여부는 중도금 대출(처분조건부 등)과 자격 요건에 영향을 줄 수 있으므로 사전에 GH·은행에 개별 확인하세요.'
+      },
+      {
+        id: 'faq-7',
+        category: 'docs',
+        unit: '공통',
+        credibility: 'medium',
+        freq: 39,
+        q: '예비당첨자 서류 심사와 동호수 추첨은 언제 진행되나요? 예비번호는 얼마나 돌까요?',
+        summary: '정당계약 종료 후 잔여 물량에 대해 예비 순번대로 동호수 추첨(84㎡는 1월경 예상)을 진행합니다. 특공 중복당첨·부적격으로 10~20%가량 돌 수 있어 끝까지 참여를 권장합니다.',
+        answer: [
+          '<strong>예비 진행 순서</strong>: 서류 미제출자가 있어도 즉시 예비 1번이 승격되는 것이 아니라, 정당계약 기간이 모두 끝난 뒤 남은 동호수를 모아 예비당첨자 대상 현장 동호수 추첨을 진행합니다. (84㎡는 12월 말 계약 후 1월경 연락 예상)',
+          '<strong>예비 서류 심사</strong>: 정당계약 직후 빠른 계약을 위해 서류 제출한 예비당첨자도 사전 부적격 심사를 병행하는 것이 통상적이며, 추첨 전까지 별도 연락이 없다면 서류 통과 상태로 봅니다.',
+          '<strong>예비 소진율 전망</strong>: 공공분양 특공은 부부 중복당첨(84+59, 다자녀·신생아·생초 등)과 소득·자산 부적격, 자금 부담 포기가 겹쳐 통상 공급 물량의 <strong>10~20% 수준</strong>까지 도는 사례가 많습니다.'
+        ],
+        sources: [
+          { type: '현장 안내', who: '84B 예비당첨자', date: '11/19·12/1', note: '모델하우스 안내: 정당계약 이후 동호수 추첨 연락(1월경 예상), 사전 연락은 부적격 소명용' },
+          { type: '입주자 경험', who: '타 단지 예비 경험 입주예정자 복수', date: '11/25·11/29', note: '타 단지 예비 현장 추첨 경험 공유(불참자 많아 뒷번호까지 기회 발생, 계약금 단기 준비 필요)' }
+        ],
+        caution: '예비 동호수 추첨은 안내 문자 후 며칠 뒤 주말에 바로 진행되어 계약금을 급히 마련해야 할 수 있으니 미리 자금 계획을 세워두세요.'
+      },
+      {
+        id: 'faq-8',
+        category: 'contract',
+        unit: '공통',
+        credibility: 'high',
+        freq: 60,
+        q: '정당계약 일정과 계약 당일에 실제로 납부해야 하는 금액은 얼마인가요?',
+        summary: '84㎡는 2026.12.21~23, 59㎡는 2027.01.25~27 계약이며, 계약 당일에는 분양가 10% 계약금과 발코니 확장 계약금 20%만 납부합니다. 유상옵션은 추후 별도 계약입니다.',
+        answer: [
+          '<strong>정당계약 일정 (사전예약제)</strong>: 84㎡ 공공분양 <strong>2026년 12월 21일~23일</strong> / 59㎡ 지분적립형 <strong>2027년 1월 25일~27일</strong>.',
+          '<strong>계약 당일 필요 자금</strong>: ① 분양가(59㎡는 최초지분 25%가 아닌 계약 기준 10%)의 <strong>계약금 10%</strong> + ② <strong>발코니 확장비의 20%</strong> (예: 84B 확장비 400만 중 80만, 59B 650만 중 130만).',
+          '<strong>유상옵션 계약 시점</strong>: 추가선택품목(시스템에어컨·중문·조명 등) 계약은 정당계약과 별개이며, <strong>2027년 1~2월경</strong> 별도 공지 및 옵션 설명회(모델하우스 재개방) 후 체크·계약할 예정입니다.',
+          '<strong>마이너스옵션(마옵) 시점</strong>: 일반 유상옵션과 달리 마이너스옵션 선택 여부는 <strong>정당계약 시점에 결정</strong>해야 합니다.'
+        ],
+        sources: [
+          { type: '공고문 원문', who: '입주예정자(공고문 확인)', date: '12/2', note: '입주자모집공고문 확인: 분양계약금 10% + 발코니확장 계약금 20%, 유상옵션 별도 계약 조항 인용' },
+          { type: '모하 안내', who: '입주예정자 복수(모하 안내)', date: '11/23·12/1', note: '2027년 1~2월 옵션 설명회 시 모델하우스 재개방 및 59㎡ 정당계약일(1/25~27) 확인' }
+        ],
+        caution: '인지세·수입인지 등 소액 부대비용 및 정확한 입금 계좌는 계약 안내 문자를 통해 최종 확인하세요.'
+      },
+      {
+        id: 'faq-9',
+        category: 'contract',
+        unit: '공통',
+        credibility: 'high',
+        freq: 71,
+        q: '당첨된 청약통장, 언제 해지해도 되나요? 정책대출 우대금리 불이익이 있다는데 사실인가요?',
+        summary: '최소 정당계약 확정 전에는 절대 해지하지 마세요. 특히 2026년부터 디딤돌·신생아 특례대출 등 정책대출 예정자는 통장을 해지하면 우대금리(0.3~0.5%p)를 못 받습니다.',
+        answer: [
+          '<strong>계약 전 해지 금지</strong>: 부적격 판정 시 일정 요건 하에 청약통장을 부활할 수 있으므로, <strong>반드시 자격 검증 및 정당계약이 확정된 이후</strong> 해지를 결정해야 합니다. (모하 공식 안내)',
+          '<strong>[중요] 2026.01.01 정책대출 규정 변경</strong>: 2026년 1월 1일 이후 신청분부터 디딤돌·신생아 특례대출 등 기금 정책대출 신청 시 <strong>청약통장이 해지 상태면 우대금리(0.3~0.5%p) 예외 적용이 폐지</strong>되었습니다. (HUG 서면 답변 확인)',
+          '<strong>대출 기간 중 유지 필요</strong>: 잔금대출 시점뿐 아니라 대출 상환 기간 중 통장을 해지해도 우대금리가 제외됩니다.',
+          '<strong>대안 활용</strong>: 계약금이 부족하다면 통장을 깨지 않고 <strong>청약통장 담보대출(예금담보대출)</strong>이나 배우자 미당첨 통장 유지·예적금 담보대출을 활용하는 전략이 공유되고 있습니다.'
+        ],
+        sources: [
+          { type: 'HUG 서면 확인(공유)', who: '입주예정자 복수(HUG 답변 공유)', date: '12/7', note: '2026.01.01 시행 정책대출 청약통장 해지 시 우대금리 폐지 HUG 서면 답변 요약' },
+          { type: '공식 유선 확인', who: '커뮤니티 운영진·입주예정자 복수', date: '11/24~12/7', note: '견본주택 안내: 부적격 부활 대비 계약 확정 전 해지 금지, 배우자 미사용 통장 유지 권장' }
+        ],
+        caution: '4억 정책대출 기준 0.3~0.5%p 금리 차이는 수년간 수백만 원 이상 차이 나므로, 정책대출 이용 계획이 있다면 해지 전 반드시 기금 수탁은행에 우대금리 조건을 재확인하세요.'
+      },
+      {
+        id: 'faq-10',
+        category: 'contract',
+        unit: '84㎡ 공공분양',
+        credibility: 'caution',
+        freq: 294,
+        q: '84㎡ 마이너스옵션(마옵)으로 분양가를 9억 이하로 낮추면 신생아 특례대출이 가능한가요?',
+        summary: '마옵 약 4천만 원 차감으로 일부 저층은 계약금액 9억 이하가 가능하나, 잔금 시점 시세·공시가 기준 적용 여부와 입주 시 신생아 요건(2년 내 출산), 하자·인테리어 리스크를 반드시 재확인해야 합니다.',
+        answer: [
+          '<strong>마옵 검토 배경</strong>: 84㎡ 저층(일부 층수 제외, 9~10층 이상은 마옵해도 9억 초과 사례 다수)에서 마이너스옵션(약 4,000만 원 차감)을 선택해 분양계약금액 9억 원 이하 기준을 맞춰 신생아 특례대출(최대 4억, 5년간 저금리)을 노리는 논의가 활발했습니다.',
+          '<strong>핵심 불확실성 ① 주택가격 산정</strong>: 입주 시점(2029년)에 분양가가 아닌 <strong>KB시세 또는 공시가격이 우선 적용될 수 있다</strong>는 지적이 제기되어, 마옵만으로 9억 이하 요건이 보장되는지 금융기관 확인이 필요합니다.',
+          '<strong>핵심 불확실성 ② 출산 시점·실익</strong>: 신생아 특례는 대출 신청 시점 기준 2년 내 출산 자녀가 있어야 하며, 특례금리는 5년 적용입니다.',
+          '<strong>시공·비용 리스크</strong>: 마옵 세대는 마감·가구·벽체 일부 없이 시멘트 상태로 인도되어 3년 뒤 인테리어 비용(철거비는 없으나 기본 시공 4천~6천만 원+)과 하자보수 책임 분쟁, 중도금 대출 취급 제한 리스크가 거론됩니다.'
+        ],
+        sources: [
+          { type: '입주자 토론·경험', who: '84㎡ 입주예정자 다수', date: '11/18~12/8', note: '마옵 9억 이하 층수 한계, 입주시점 시세 우선 적용 우려, 셀프/업체 인테리어 실제 견적 비교' },
+          { type: '모하 확인 한계', who: '채팅방 운영진·입주예정자', date: '11/21·12/2', note: '공고상 마옵은 정당계약 시 결정 필요(일부 모하 직원은 추후 결정이라 오안내)' }
+        ],
+        caution: '<strong>[미확정·주의]</strong> 2029년 입주 시점의 신생아 특례대출 주택가격 판정 기준(분양가 vs 시세/공시가)은 정책 변동 가능성이 크므로, 대출 목적만으로 마옵을 선택하기 전 HUG·주택도시기금에 서면 확인하세요.'
+      },
+      {
+        id: 'faq-11',
+        category: 'contract',
+        unit: '84㎡ 공공분양',
+        credibility: 'caution',
+        freq: 499,
+        q: '84B 다용도실 유상옵션(206만 원)을 안 하면 거실·주방쪽 문이 벽으로 막히나요?',
+        summary: '모델하우스 직원마다 "일반 여닫이(팬트리형) 문이 달린다"와 "벽으로 막힌다"로 답변이 엇갈렸습니다. 기본형 VR 링크를 직접 확인하고 2월 옵션 설명회에서 도면으로 최종 확인하세요.',
+        answer: [
+          '<strong>답변 혼선 현황</strong>: ① 11/21 방문 질문 시 모하 직원은 "옵션은 슬라이딩 도어이고, <strong>기본형은 신발장 팬트리 문 같은 일반 여닫이 형태</strong>"라고 답변했습니다. ② 반면 11/22 다른 방문자에게는 "옵션 미선택 시 <strong>거실쪽이 아예 벽처럼 막혀 마감</strong>된다"고 상반되게 안내했습니다.',
+          '<strong>옵션 장단점 분석</strong>: 유상옵션(병렬/직렬 특화 206만 원)은 현관-다용도실-주방 순환동선(포켓 슬라이딩 도어, 단 주방→다용도실 문은 여닫이)이 장점이지만, 수납장 사이 복도가 좁고 배수구·급수 접근이 불편하며 세탁기 외 추가 콘센트가 없다는 아쉬움이 큽니다.',
+          '<strong>대안 의견</strong>: 뚜껑형 김치냉장고나 올인원 세탁건조기를 둘 경우, 옵션 없이 기본형으로 두고 사제 상단장·직렬 배치를 검토하는 입주자도 많습니다.',
+          '<strong>확인 방법</strong>: [아파트 유용한 정보 → 유용한 링크] 메뉴의 <strong>84B 기본형 VR 평면도</strong>를 확인하시고, 2027년 2월 옵션 계약 전 정식 마감재 리스트·도면을 필수로 확인하세요.'
+        ],
+        sources: [
+          { type: '현장 답변 상이', who: '현장 방문 입주예정자 복수(11/21·22·24)', date: '11/20~11/24', note: '견본주택 현장 직원별 기본형 도어 형태 안내 불일치 확인 및 다용도실 콘센트·여닫이 구조 실사' },
+          { type: 'VR 기본형 링크', who: '입주예정자 복수', date: '11/23', note: '84B 기본형 xroo VR 공간 링크 공유' }
+        ],
+        caution: '<strong>[이견·주의]</strong> 단기 채용 안내 직원 간 설명이 다른 대표 항목입니다. 유상옵션 계약(2027년 2월경) 시점까지 시공사 공식 도면·카탈로그를 확인한 뒤 결정하세요.'
+      },
+      {
+        id: 'faq-12',
+        category: 'contract',
+        unit: '84㎡ 공공분양',
+        credibility: 'good',
+        freq: 310,
+        q: '현관 중문, 시스템에어컨, 인덕션·식세기·오븐, 조명 옵션 선택 시 꼭 알아야 할 실전 팁은?',
+        summary: '중문 사제 시공 시 소방 감지기 이슈, 인덕션 미선택 시 가스배관 노출, 식세기·오븐 미선택 시 콘센트·배관 누락 여부, 조명 미선택 시 우물천장 유무를 체크해야 합니다.',
+        answer: [
+          '<strong>현관 중문 (약 153만 원)</strong>: 신축 공동주택은 아날로그 연동형 화재감지기가 적용되어 사제 중문 설치 시 소방 세대점검에서 감지기 미설치 지적을 받을 수 있으며, 사후 감지기 추가 비용이 클 수 있어 옵션 선호도가 높습니다.',
+          '<strong>시스템에어컨 (5대 공청형 약 874만 원)</strong>: 사제(예: 임직원가 4대 약 500만)보다 비싸지만 천장 마감, 배관 깔끔함, 하자보수 책임 일원화 측면에서 옵션 선택 의견이 많습니다.',
+          '<strong>인덕션·식세기·오븐</strong>: 인덕션 미선택 시 가스쿡탑용 가스배관·감지기가 설치됩니다. 식세기는 미선택 시 배관·전기 별도 공사가 필요하며(모하 확인), 오븐 자리 콘센트 유무는 직원별 답변이 달라 추후 확인이 필요합니다.',
+          '<strong>조명·우물천장</strong>: 조명 옵션 미선택 시 우물천장 유무 및 공용욕실 조도(매립등 추가 여부)를 확인하세요. 조명1 선택 시 냉장고 상부장 3칸 중 2칸이 전기선으로 줄어든다는 현장 관찰이 공유됐습니다.',
+          '<strong>냉장고장 치수(84B)</strong>: 순수 냉장고 공간 가로 약 1,830mm·깊이 700mm(키친핏 기준). 일반 뚱냉장고는 앞으로 다소 튀어나오나 바닥 스티커 확인 결과 동선 방해는 크지 않은 편.'
+        ],
+        sources: [
+          { type: '공고 유의사항·현장확인', who: '현장 실사 입주예정자 다수·채팅방 운영진', date: '11/18~12/2', note: '옵션 미선택 시 콘센트 변경 공고 문구, 냉장고장 1830mm 실측, 상부장 축소·식세기 배관 현장 확인' },
+          { type: '전문 경험 공유', who: '입주예정자(관련 실무 경험)', date: '11/19·11/21', note: '신축 아날로그 화재감지기 수신기 연동 및 중문 사제 설치 시 소방점검 주의사항' }
+        ],
+        caution: '옵션 가전(냉장고 등)은 센트레빌 월패드(C-HOME) 연동이 제한될 수 있으며 제조사 앱으로 제어합니다. (공고 유의사항)'
+      },
+      {
+        id: 'faq-13',
+        category: 'share59',
+        unit: '59㎡ 지분적립형',
+        credibility: 'high',
+        freq: 126,
+        q: '59㎡ 지분적립형 대출 상품이 확정됐나요? 계약금·보증금·잔금·추가지분 대출 조건은?',
+        summary: 'GH 담당자 직접 방문 확인(11/26) 결과 전용 대출상품이 확정되었습니다. 계약금 10%·보증금은 대출 불가, 입주 잔금 15%는 최대 40%, 2회차~는 매회 최대 약 5,600만 원 대출 가능합니다.',
+        answer: [
+          '<strong>계약 시 (2027.01)</strong>: 계약금 10%는 대출 불가, 본인 자금으로 직접 마련해야 합니다.',
+          '<strong>입주 시 (2029.10)</strong>: 임대보증금은 대출 불가합니다. 단, <strong>입주 시 납부하는 15% 잔금에 대해서는 최대 40%까지 대출 가능</strong>합니다.',
+          '<strong>추가지분 취득 시 (2회차~)</strong>: 매 회차당 <strong>최대 약 5,600만 원까지 대출 가능</strong>합니다. (단, 마지막 회차는 대출 불가)',
+          '<strong>금리·협약은행</strong>: 일반 주택담보대출과 동일하게 \'기준금리 + 가산금리\' 방식이며, <strong>우리은행과 최대 0.8% 우대금리</strong>(적금·급여이체 등 조건 충족 시) 적용을 협의했습니다. 정확한 금리는 실제 실행 시점에 확정됩니다.',
+          '<strong>초기 필요 현금 감안</strong>: 입주자 시뮬레이션 기준 계약금 약 7천만 + 입주 잔금 자기부담 약 7,800만 + 최소 보증금 6,600만 등 최소 2억 원대 자금 계획이 거론됩니다.'
+        ],
+        sources: [
+          { type: 'GH 직접 방문 확인', who: '커뮤니티 운영진(지역 거주자)', date: '11/26', note: 'GH(경기주택도시공사) 직접 방문하여 대출상품 개발 담당자에게 최종 확정안(11/24 확정) 확인 후 공유' },
+          { type: '자금계획 정리', who: '커뮤니티 운영진·59㎡ 당첨자', date: '11/26~27', note: '네이버 카페 59㎡ 자금계획표 및 최소 필요자금 산출' }
+        ],
+        caution: '11/24 유선 문의에서는 "최초지분 대출 불가/미확정"으로 안내되었으나 11/26 GH 방문에서 최종 확정안이 확인되었습니다. 정당계약 시 배포될 공식 안내서를 최종 확인하세요.'
+      },
+      {
+        id: 'faq-14',
+        category: 'share59',
+        unit: '59㎡ 지분적립형',
+        credibility: 'high',
+        freq: 93,
+        q: '59㎡ 임대보증금 전환요율은 얼마인가요? 20년 소유권 취득 기간을 앞당길 수 있나요?',
+        summary: '보증금 전환요율은 현재 3.5%(입주 시 ±0.1~0.5%p 변동 가능)이며, 보증금을 6,600만~3.3억 사이로 조절해 월세를 줄일 수 있습니다. 20년 분할취득 기간 단축은 제도상 불가합니다.',
+        answer: [
+          '<strong>보증금·월세 전환요율</strong>: GH 담당자 확인 기준 현재 보증금 전환요율은 <strong>연 3.5%</strong>이며, 2029년 입주 시점에 약 0.1~0.5%p 범위 내에서 변동될 수 있습니다.',
+          '<strong>보증금 납부 범위</strong>: 최소 보증금(약 6,600만 원)부터 최대 보증금(약 3.3억 원) 사이에서 보증금을 높이면 미취득 지분에 대한 월 임대료가 줄어드는 구조입니다. (중간 금액 선택 가능 여부는 계약 시 세부 안내 확인 필요)',
+          '<strong>소유권 100% 조기 취득 여부</strong>: 지분적립형은 20년(4년마다 분할)에 걸쳐 단계적으로 지분을 취득하는 공공분양 제도로, 보증금을 일시 납부한다고 20년 기한을 임의로 앞당길 수는 없습니다.'
+        ],
+        sources: [
+          { type: 'GH 직접 방문 확인', who: '커뮤니티 운영진(지역 거주자)', date: '11/26', note: 'GH 담당자 확인: 보증금 대출 불가, 현재 전환요율 3.5% 및 입주 시 변동폭 안내' },
+          { type: '공고문·제도 분석', who: '59㎡ 입주예정자 복수', date: '11/19~11/29', note: '최소 보증금 6,600만 ~ 최대 3.3억 구조 및 20년 분할취득 규정 확인' }
+        ],
+        caution: '보증금을 1.5억·2억 등 원하는 중간 단위로 자유롭게 납부할 수 있는지는 계약 안내서에서 전환 단위 기준을 확인하세요.'
+      },
+      {
+        id: 'faq-15',
+        category: 'share59',
+        unit: '59㎡ 지분적립형',
+        credibility: 'good',
+        freq: 93,
+        q: '59㎡ 추가지분 \'가산이자\'는 이중 부과인가요? 10년 뒤 중도 매도하면 GH가 개입하나요?',
+        summary: '가산이자는 최초 분양가로 집값을 고정해 두고 나중에 나눠 내는 데 따른 분할납부 이자(단리) 성격입니다. 10년 전매제한 후 중도 매도 시 GH 승인이 필요하며 시세 차익은 지분 비율대로 나눕니다.',
+        answer: [
+          '<strong>가산이자의 성격</strong>: 아직 사지 않은 지분의 사용료는 보증금·월세로 내고, 가산이자는 <strong>미래에 살 지분 가격을 최초 분양가 기준으로 고정해 두는 대신 내는 분할납부 이자</strong>(공공주택 특별법 시행령 기준 정기예금 금리 반영 단리)입니다.',
+          '<strong>실거주 관점 유불리</strong>: 가산이자와 임대료를 합쳐도 20년 만기 일반 주담대 이자와 비슷하거나 인플레이션 시 유리하며, 취득한 지분의 향후 시세 상승분은 수분양자 몫이 됩니다. (반대로 집값 하락 시에도 약정 가격에 매수해야 하는 점은 유의)',
+          '<strong>10년 후 중도 매도·임대</strong>: 전매제한(10년) 이후 100% 취득 전에 매도하려면 가족·친지 간 저가 편법 거래 방지를 위해 <strong>GH 승인</strong>이 필요하며, 매도 시점 시세 차익은 보유 지분 비율대로 GH와 배분합니다. 거주의무(5년) 종료 후 임대(전대) 여부도 GH 협의가 필요합니다.'
+        ],
+        sources: [
+          { type: '법령·입주자 분석', who: '입주예정자 복수(법령·비용 분석)', date: '11/27~11/29', note: '공공주택 특별법 시행령 가산이자 산정 구조 및 20년 주담대 대비 비용 시뮬레이션' },
+          { type: '커뮤니티 운영진·토론 정리', who: '커뮤니티 운영진·입주예정자', date: '11/26', note: 'GH 매도 승인 취지(저가 거래 방지), 지분 비율별 차익 배분 및 전매제한 후 임대 협의 필요성' }
+        ],
+        caution: '지분적립형은 단기 시세차익 투자보다는 초기 자본 부담을 줄여 광교에 장기 실거주하려는 수요에 적합한 상품입니다.'
+      },
+      {
+        id: 'faq-16',
+        category: 'loan',
+        unit: '84㎡ 공공분양',
+        credibility: 'caution',
+        freq: 236,
+        q: '84㎡ 중도금 집단대출(40%)·자납(20%) 순서와 협약 은행은 언제 정해지나요?',
+        summary: '협약 은행과 자납 회차 순서는 아직 미확정이며, 정당계약 이후 은행과 협의해 공지됩니다. 통상 자납 20%는 중반~후반 회차에 배치될 가능성이 높다는 안내가 있었습니다.',
+        answer: [
+          '<strong>납부 구조</strong>: 분양가 기준 계약금 10%(자납) + 중도금 60%(집단대출 40% + 자납 20%) + 잔금 30%(입주 시 주담대 전환 및 자기자금).',
+          '<strong>은행 선정 시점</strong>: 11월 말 기준 중도금 대출 협약 은행은 아직 선정되지 않았으며, <strong>정당계약(12/21~23) 완료 이후 은행과 협의</strong>해 계약자에게 별도 공지될 예정입니다.',
+          '<strong>자납 20% 회차 예상</strong>: 1차부터 자납하면 수분양자 부담과 연체 위험이 커지므로, 모하 문의 결과 자납 회차는 <strong>뒤쪽(5~6회차 등)에 배치될 확률이 높다</strong>고 안내되었습니다.',
+          '<strong>잔금 대출 전환</strong>: 신축 아파트는 입주 시 등기가 늦게 나오므로 협약 은행과 법무사가 후취담보이행확약으로 잔금 주담대를 실행해 기존 중도금 대출을 대환하게 됩니다.'
+        ],
+        sources: [
+          { type: '모하 유선/현장 확인', who: '채팅방 운영진·입주예정자 복수', date: '11/21·11/24', note: '중도금 은행 미확정(정당계약 후 협의), 자납 회차 후반부 배치 가능성 안내' },
+          { type: '입주자 경험', who: '84㎡ 입주예정자 복수', date: '11/20·11/26', note: '신축 후취담보 협약은행 구조 및 84㎡ 자금 흐름 시뮬레이션' }
+        ],
+        caution: '<strong>[미확정·주의]</strong> 협약 은행, 중도금 대출 금리, 자납 회차 순서, 그리고 당첨 후 타 주택 취득 시 처분조건부 집단대출 가능 여부는 모두 정당계약 후 은행 선정 시 최종 확정됩니다.'
+      },
+      {
+        id: 'faq-17',
+        category: 'loan',
+        unit: '공통',
+        credibility: 'high',
+        freq: 64,
+        q: '청약에 당첨되면 현재 이용 중인 버팀목·신생아 특례 전세대출을 바로 갚아야 하나요?',
+        summary: '아니요. 청약 당첨(분양권 보유)만으로 무주택 자격이 즉시 상실되지 않으며, 2029년 실제 입주·소유권 이전 시점까지 기존 전세대출을 유지할 수 있습니다.',
+        answer: [
+          '<strong>무주택 지위 유지</strong>: 청약에 당첨되어 분양권을 보유하더라도 실제 아파트에 입주해 잔금을 치르고 <strong>소유권을 이전받기 전까지는 무주택 세대주 지위가 유지</strong>됩니다.',
+          '<strong>전세대출 상환 시점</strong>: 버팀목 전세대출·신생아 특례 전세대출 모두 당첨 시점에 즉시 회수되지 않으며, <strong>2029년 입주 지정일(잔금 납부·등기 시점)</strong>에 기존 전세보증금을 돌려받아 상환하면 됩니다.',
+          '<strong>입주 전 이사 시 전세대출</strong>: 입주 전까지 2~3년간 전세를 옮겨야 하는 경우에도 분양권 상태에서는 신생아 전세대출 등 이용 가능하다는 직접 문의 결과가 공유되었습니다.'
+        ],
+        sources: [
+          { type: '기금·은행 직접 문의', who: '입주예정자(직접 문의)', date: '11/23', note: '신생아 특례 전세대출 직접 문의 결과: 분양권 보유 가능, 잔금·등기 시점부터 불가 확인' },
+          { type: '운영진 정리', who: '커뮤니티 운영진(지역 거주자)', date: '11/23', note: '버팀목 전세대출 유지 및 입주 지정일 상환 절차 정리' }
+        ],
+        caution: '시중은행 자체 전세대출 상품이나 연장 시점의 개별 약관(분양권 가액 제한 등)은 이용 중인 은행 지점에 한 번 더 확인하세요.'
+      },
+      {
+        id: 'faq-18',
+        category: 'loan',
+        unit: '84㎡ 공공분양',
+        credibility: 'medium',
+        freq: 66,
+        q: '84㎡ 취득세는 대략 얼마인가요? 주담대 한도·LTV·방공제는 어떻게 계산하나요?',
+        summary: '84㎡는 9억 초과 구간으로 취득가액(분양가+확장+옵션)의 3.3%(무옵션 약 3,144만 원) 수준입니다. 대출은 일반 LTV 40% / 생애최초 60~70%(최대 6억·DSR·방공제 적용)로 보수적 계산이 필요합니다.',
+        answer: [
+          '<strong>취득세 추산</strong>: 취득가액(분양가 + 발코니 확장비 + 유상옵션)이 9억 원을 초과하면 전용 85㎡ 이하라도 3.3%(취득세 3% + 지방교육세 0.3%)가 적용됩니다. 84B 10층 이상 무옵션 기준 약 <strong>3,144만 원</strong> 수준입니다. (단, 2029년 입주 전 지방세법 개정 여부 주시)',
+          '<strong>LTV 및 한도</strong>: 규제지역 일반 차주는 LTV 40%, 생애최초 구매자는 LTV 60~70%가 적용되나 소득·DSR 및 최대 한도(6억 원) 제한과 방공제(약 4,800만 원, MCG/MCI 가입 여부 따라 상이)가 변수입니다.',
+          '<strong>연봉별 추론</strong>: 금리 5.5%·30년 만기 단순 추론 시 부부합산 세전 연봉 8천만 원 약 4억, 1억 원 약 5억, 1.2억 원 약 6억 수준으로 계산됩니다.',
+          '<strong>거주의무 유예 전세</strong>: 거주의무 개시일 유예(3년 내 입주)를 활용해 입주 초 2년 전세를 고민하는 의견도 있으나, 잔금을 먼저 납부해야 소유권이 넘어가므로 전세대출 없는 현금 세입자를 구해야 하는 제약이 있습니다.'
+        ],
+        sources: [
+          { type: '입주자 계산·보도자료', who: '입주예정자·예비당첨자 복수', date: '11/19~11/27', note: '국토부·금융위 LTV 보도자료(생초 유지), 84B 취득세 3.3% 산출 및 연봉별 대출 추론표 공유' }
+        ],
+        caution: '2029년 입주 시점의 KB시세(인근 호반·아이파크 15~16억대 형성)가 대출 기준가액으로 반영될 경우 LTV 40%로도 한도가 늘어날 수 있으나, 스트레스 DSR과 향후 대출 규제 변동이 크므로 보수적으로 자금을 잡으세요.'
+      },
+      {
+        id: 'faq-19',
+        category: 'living',
+        unit: '공통',
+        credibility: 'high',
+        freq: 270,
+        q: '초등학교는 어디로 배정되나요? 바로 옆 소화초·중앙기독초는 보낼 수 있나요?',
+        summary: '공립 초등학교는 \'매원초등학교\' 통학구역(도보 약 15분)입니다. 단지 바로 옆 소화초·중앙기독초는 사립초로 별도 추천·추첨 전형과 연간 약 1천만 원대 학비가 필요합니다.',
+        answer: [
+          '<strong>공립 배정: 매원초등학교</strong> — 학구도안내서비스(<code class="px-1 rounded bg-[var(--background)]">원천동 633</code>) 공식 확인 결과 매원초 통학구역입니다. 광교호수초는 통학구역 외로 배정 불가합니다.',
+          '<strong>통학 대책 논의</strong>: 도보 약 15분 거리이며 어린 자녀 가구가 많아 입예협 결성 후 <strong>단지 공동 셔틀버스</strong> 운영, 안심통학로 민원, 교육지원청 과밀학급 증축·지원 요청을 추진할 예정입니다.',
+          '<strong>인접 사립초 2곳</strong>: ① <strong>소화초(천주교)</strong> — 신부 추천 50% + 지역우선 추첨 50%, 연간 교육비 약 1,049~1,133만 원(입학금 100만 별도). ② <strong>중앙기독초(기독교)</strong> — 원천침례교회 교인 90% + 타교회 추첨 10%.',
+          '<strong>초등학교 신설 가능성</strong>: 인접 국토지리정보원 부지에 초등학교 신설 국민제안이 접수됐으나, 해당 부지는 경위도 중심점 보존 및 과거 임대주택 추진 이력이 있고 제도상 \'국민제안\'이 아닌 민원 성격으로 현실화 가능성은 낮게 평가됩니다.',
+          '<strong>중학교 학군</strong>: 광교중학군(광교중·광교호수중·수원다산중·연무중·이의중, 전부 남녀공학)이며 2028년 광교 내 중학교 신설 예정입니다.'
+        ],
+        sources: [
+          { type: '공식 기관 조회', who: '입주예정자 복수(학구도 조회)', date: '11/24·12/7', note: '학구도안내서비스(schoolzone.emac.kr) 원천동 633 공식 통학구역 및 광교중학군 조회' },
+          { type: '입주자 직접 조사', who: '입주예정자 다수(직접 조사)', date: '11/21~12/7', note: '소화초 연간 교육비·전형, 중앙기독초 전형, 국토지리정보원 부지 이력 및 셔틀 견적 조사' }
+        ],
+        caution: '과밀 이슈로 타 지역에서 배정 갈등 사례가 있었으므로 입주 전 수원교육지원청의 매원초 수용 계획을 지속 모니터링해야 합니다.'
+      },
+      {
+        id: 'faq-20',
+        category: 'living',
+        unit: '공통',
+        credibility: 'good',
+        freq: 245,
+        q: '인동선·경기남부광역철도(경남광) 등 교통 호재와 삼성·하이닉스 \'셔세권\'은 어떤가요?',
+        summary: '동탄인덕원선(원천역·아주대삼거리역)은 확정·공사 중으로 2029년 입주와 맞물립니다. 경기남부광역철도는 5차 철도망 미확정 장기 호재이며, 삼전·하닉 셔틀은 인근 호반 정문(도보 5~10분)에서 탑승합니다.',
+        answer: [
+          '<strong>확정 철도 (동탄인덕원선)</strong>: <strong>원천역(110정거장)</strong>과 <strong>아주대삼거리역</strong>이 공사 중이며 2029년 입주 시기와 맞물립니다. 앞동 기준 아주대삼거리역이 근소하게 가깝고, 월드컵경기장역(신분당선 연장 환승) 연계가 가능합니다.',
+          '<strong>장기 호재 (경기남부광역철도 · 미확정)</strong>: 제5차 국가철도망 구축계획 반영 여부가 관건입니다. 아주대삼거리역 또는 법원사거리역·원천역 반영 시 잠실권 접근성이 크게 개선되나, 노선·역사 모두 미확정이며 2040년 이후 장기 관점으로 봐야 합니다.',
+          '<strong>자차·버스</strong>: 단지 앞 법원로 지하차도 → 광교·상현IC → 용인서울고속도로(판교·강남) 진입이 빠르고, 소화초 앞 강남역 직행버스 및 광교중앙역 연계 버스를 이용할 수 있습니다.',
+          '<strong>삼성전자·SK하이닉스 셔틀</strong>: 정류장은 호반 1002동 정문 앞 / 남부경찰서 앞입니다. 직선 250~300m로 도보 5~10분(횡단보도·동 위치 따라 체감 차이) 소요되어 실용적인 통근권으로 평가됩니다.'
+        ],
+        sources: [
+          { type: '커뮤니티 운영진·뉴스 확인', who: '커뮤니티 운영진·입주예정자 복수', date: '11/19~12/4', note: '인동선 공사 확정, 제5차 국가철도망 공청회 기사, 주변 버스노선 및 광교·상현IC 동선 정리' },
+          { type: '직장인·거주자 확인', who: '인근 직장인 입주예정자 복수', date: '12/8', note: '호반 1002동 앞 / 남부경찰서 앞 통근 셔틀 정류장 위치 및 실제 도보 시간 논의' }
+        ],
+        caution: '경기남부광역철도는 아직 국가철도망 확정 고시 및 세부 역사가 결정되지 않았으므로 확정 호재(인동선)와 구분해 판단해야 합니다.'
+      },
+      {
+        id: 'faq-21',
+        category: 'living',
+        unit: '59㎡ 지분적립형',
+        credibility: 'high',
+        freq: 58,
+        q: '59B 타입의 서비스면적(발코니 확장면적)이 59A보다 정말 5.5평 넘게 넓은가요?',
+        summary: '네, 견본주택 유선 확인(12/2) 결과 59A는 19.47㎡, 59B는 37.84㎡로 약 18.38㎡(5.56평) 차이납니다. 3면 돌출 외벽 설계 덕분입니다.',
+        answer: [
+          '<strong>공식 확인 수치</strong>: 59A 발코니 확장면적 <strong>19.468㎡(약 5.89평)</strong> vs 59B <strong>37.8431㎡(약 11.45평)</strong> → 차이 약 <strong>18.38㎡(약 5.56평)</strong>.',
+          '<strong>설계 이유</strong>: 법적으로 외벽에서 1.5m까지 발코니 서비스면적을 줄 수 있는데, 59B는 약 3면 이상이 외벽으로 돌출된 특화 배치 덕분에 84형에 근접할 만큼 서비스면적이 넓게 나왔습니다. (59B 발코니 확장비 650만 원 vs 84B 400만 원)',
+          '<strong>알파룸 활용 고민</strong>: 59B 알파룸은 수납강화형(드레스룸·팬트리)으로 할지, 확장해 공부방·서재로 쓸지 가족 구성에 따라 선택이 갈립니다. (59A는 별도 알파룸 없음)'
+        ],
+        sources: [
+          { type: '공식 유선 확인', who: '59㎡ 당첨 입주예정자', date: '12/2', note: '견본주택 유선 문의로 59A(19.468㎡)·59B(37.8431㎡) 정확한 확장면적 수치 확인' },
+          { type: '공고문 대조', who: '입주예정자 복수(공고 대조)', date: '12/2~12/3', note: '타입별 발코니 확장비(59B 650만 vs 84B 400만) 및 3면 외벽 구조 분석' }
+        ],
+        caution: '59B는 돌출 구조상 거실 창문에서 옆 라인 외벽 간섭 여부를 배치도로 함께 확인해 두는 것이 좋습니다.'
+      },
+      {
+        id: 'faq-22',
+        category: 'living',
+        unit: '공통',
+        credibility: 'medium',
+        freq: 84,
+        q: '도로명 주소(광교중앙로 vs 월드컵로), 1702동 엘리베이터, 층간소음 등급 이슈는 어떻게 되나요?',
+        summary: '도로명 주소는 아직 미확정으로 입예협 구성 후 \'광교중앙로\' 신청을 추진할 예정입니다. 층간소음 성능보고서 차이는 GH에 질의 접수된 상태입니다.',
+        answer: [
+          '<strong>도로명 주소</strong>: 현재 미확정입니다. 정문이 월드컵로 방향이지만 인접 소화초가 \'광교중앙로\'를 쓰고, 호반도 출입구 도로와 무관하게 \'광교호수공원로\'를 부여받은 선례가 있어 <strong>입예협 결성 후 입주민 서명으로 \'광교중앙로\' 부여를 공식 요청</strong>할 계획입니다.',
+          '<strong>1702동 외부 엘리베이터</strong>: 1702동 하부 외부 연결 엘리베이터의 외부인 무단 통행 및 관리비 부담을 막기 위한 출입 통제 방안이 입예협 안건으로 제기되었습니다.',
+          '<strong>층간소음 등급</strong>: 민간사업자 모집공고상 경량·중량 1/2등급 기준과 성능보고서 표기 간 차이에 대해 입주예정자가 <strong>GH에 공식 문의를 접수</strong>해 답변을 기다리고 있습니다.',
+          '<strong>주차·소음</strong>: 세대당 1.5대 광폭주차장 적용. 과학고사거리 속도제한(30~50km/h)으로 도로 소음은 크지 않을 것으로 보이나, 소화초 등하교 시간대 주변 정체 및 아주대병원 헬기 소음은 임장 시 체크 포인트입니다.'
+        ],
+        sources: [
+          { type: '입주자 조사·질의', who: '입주예정자 다수(조사·질의)', date: '11/22~12/4', note: '도로명 주소 부여 절차·호반 선례 조사, GH 층간소음 등급 공식 질의 접수, 입예협 안건 정리' }
+        ],
+        caution: 'GH의 층간소음 질의 회신 및 입예협 정식 출범(계약 완료 후) 일정은 공식 네이버 카페와 입주자 공지방에서 후속 확인이 필요합니다.'
+      }
+    ];
+
+    const USEFUL_LINKS = [
+      {
+        cat: '공식·분양',
+        badge: '공식',
+        badgeCls: 'tint-success',
+        title: '광교 자연앤센트레빌 공식 홈페이지 (서류안내)',
+        desc: '공급유형별 제출 서류 목록, 양식 다운로드, 일정 공식 안내',
+        url: 'https://광교자연앤센트레빌.com/sale-info/document/'
+      },
+      {
+        cat: '공식·분양',
+        badge: '공식',
+        badgeCls: 'tint-success',
+        title: '공식 e-모델하우스',
+        desc: '공식 홈페이지 사이버 견본주택 및 평면·마감재 안내',
+        url: 'https://xn--hc0bse624alpgn0dn2h81ac9gr89a.com/space/e-model/'
+      },
+      {
+        cat: '공식·분양',
+        badge: '공식',
+        badgeCls: 'tint-success',
+        title: 'GH 경기주택도시공사 분양공고',
+        desc: '시행사 GH 공식 분양·임대 공고 게시물 바로가기',
+        url: 'https://gh.or.kr/gh/announcement-of-salerental001.do?mode=view&articleNo=65418'
+      },
+      {
+        cat: '평면·VR',
+        badge: '실사 참고',
+        badgeCls: 'tint-primary',
+        title: '84B 타입 기본형 VR 평면도',
+        desc: '유상옵션 제외 기본형 내부 공간·문 구조 비교 확인용',
+        url: 'https://player.xroo.io/space/014117ef5f0140b39cd62aad434d65c8/6'
+      },
+      {
+        cat: '평면·VR',
+        badge: '실사 참고',
+        badgeCls: 'tint-primary',
+        title: '59B 타입 기본형 VR 평면도',
+        desc: '59B 기본형 공간감 및 알파룸·발코니 배치 확인용',
+        url: 'https://player.xroo.io/space/014117ef5f0140b39cd62aad434d65c8/2'
+      },
+      {
+        cat: '계산기',
+        badge: '유용 도구',
+        badgeCls: 'tint-primary',
+        title: '84㎡ 공공분양 자금·대출 계산기 (Apartify)',
+        desc: '계약금·중도금·잔금 시뮬레이션 (단, LTV/대출 비율은 본인 조건에 맞게 조정 필수)',
+        url: 'https://apartify.kr/c/gwanggyo-a17-public'
+      },
+      {
+        cat: '계산기',
+        badge: '유용 도구',
+        badgeCls: 'tint-primary',
+        title: '59㎡ 지분적립형 자금 계산기 (Apartify)',
+        desc: '20년간 지분 분할 취득·보증금·가산이자 시뮬레이션 도구',
+        url: 'https://apartify.kr/c/gwanggyo-a17-share'
+      },
+      {
+        cat: '입주자 카페',
+        badge: '커뮤니티',
+        badgeCls: 'tint-warning',
+        title: '입주예정자 공식 네이버 카페 (메인)',
+        desc: '공지, 서류정리, 자금계획, 주변 버스노선, 옵션 토론 아카이브',
+        url: 'https://cafe.naver.com/f-e/cafes/31819182/menus/0'
+      },
+      {
+        cat: '입주자 카페',
+        badge: '운영진 정리',
+        badgeCls: 'tint-primary',
+        title: '59㎡ 지분적립형 자금계획 총정리 글',
+        desc: 'GH 담당자 방문 확인 기반 계약금·입주자금·지분취득 대출 정리',
+        url: 'https://cafe.naver.com/f-e/cafes/31819182/articles/63?boardtype=L&referrerAllArticles=true'
+      },
+      {
+        cat: '입주자 카페',
+        badge: '운영진 정리',
+        badgeCls: 'tint-primary',
+        title: '단지 주변 버스노선·배차간격 총정리',
+        desc: '주변 정류장별 노선, 주요 구간, 출퇴근 버스 안내 (카페 로그인 필요)',
+        url: 'https://cafe.naver.com/f-e/cafes/31819182/articles/47'
+      },
+      {
+        cat: '학군·교통',
+        badge: '공식 조회',
+        badgeCls: 'tint-success',
+        title: '학구도안내서비스 (초·중·고 배정 조회)',
+        desc: '\'경기도 수원시 영통구 원천동 633\' 검색으로 공식 통학구역 확인',
+        url: 'https://schoolzone.emac.kr/gis/gis.do#'
+      },
+      {
+        cat: '학군·교통',
+        badge: '실시간',
+        badgeCls: 'tint-primary',
+        title: '단지 현장 실시간 교통 CCTV (네이버)',
+        desc: '광교 A17 공사 부지 인근 실시간 현황 확인',
+        url: 'https://rtt.map.naver.com/end-traffic/ends/web/home#cctv=1717'
+      },
+      {
+        cat: '학군·교통',
+        badge: '교통 정보',
+        badgeCls: 'tint-warning',
+        title: '동탄인덕원선 110정거장(원천역) 정보',
+        desc: '인동선 인근 역사 위치 및 사업 진행 현황 참고',
+        url: 'https://namu.wiki/w/%EB%8F%99%ED%83%84%EC%9D%B8%EB%8D%95%EC%9B%90%EC%84%A0/110%EC%A0%95%EA%B1%B0%EC%9E%A5'
+      },
+      {
+        cat: '주변 시설',
+        badge: '육아 추천',
+        badgeCls: 'tint-success',
+        title: '장난감도서관 원천점 (네이버지도)',
+        desc: '단지 바로 옆 한국자산관리공사 1층 · 연회비 1만 원 육아 꿀시설',
+        url: 'https://naver.me/GttOM8dN'
+      },
+      {
+        cat: '주변 시설',
+        badge: '의료',
+        badgeCls: 'tint-primary',
+        title: '아주대학교요양병원 (네이버지도)',
+        desc: '월드컵로150번길 21 · 단지 인접 의료 인프라 위치 확인',
+        url: 'https://naver.me/G1FFAsuM'
+      },
+      {
+        cat: '주변 시설',
+        badge: '장보기',
+        badgeCls: 'tint-success',
+        title: '중흥 농민마트 (네이버지도)',
+        desc: '중흥 인근 규모 있는 식자재·생활 마트 (입주자 추천)',
+        url: 'https://naver.me/5qD0ZhhM'
+      },
+      {
+        cat: '주변 시설',
+        badge: '생활 꿀팁',
+        badgeCls: 'tint-warning',
+        title: 'SK엔크린 대호주유소 자동세차 (네이버지도)',
+        desc: '창룡대로 442 · 주유 없이 자동세차·물기제거 가능 (전기차주 추천)',
+        url: 'https://naver.me/xQJnFAFo'
+      }
+    ];
+
+    const FOOD_ZONES = [
+      { id: 'all',    label: '전체' },
+      { id: 'near',   label: '단지·아주대·법원' },
+      { id: 'gwang',  label: '광교·행궁동' },
+      { id: 'bakery', label: '카페·베이커리' },
+      { id: 'moha',   label: '모하(수지·동천) 방문' }
+    ];
+
+    const FOOD_SPOTS = [
+      {
+        name: '신라갈비',
+        zone: 'near',
+        area: '법원사거리 · 집 앞',
+        cuisine: '한식 · 갈비',
+        badge: '실방문 인증 · 복수 추천',
+        badgeCls: 'tint-success',
+        review: '집 앞 대표 맛집으로 점심특선 추천이 가장 많았습니다. 톡방 추천을 보고 방문한 입주자가 "고기 엄청 맛있다"고 실후기 인증!',
+        tip: '온누리상품권 결제 가능 (앱에 카드 등록 시 자동 차감 + 카드 실적 인정)',
+        source: '입주예정자 다수·실방문 후기 (11/20~11/30)',
+        mapUrl: ''
+      },
+      {
+        name: '뚱보아저씨 수제돈까스',
+        zone: 'near',
+        area: '아주대 앞',
+        cuisine: '돈까스',
+        badge: '실방문 인증 · 지역 거주자 추천',
+        badgeCls: 'tint-success',
+        review: '지역 거주 운영진이 꼽은 근방 최고 가성비 돈까스 맛집. 글 보고 다녀온 입주자가 "양이 어마무시해서 하나 시켜 둘이 먹어도 될 정도"라고 후기 공유.',
+        tip: '가성비·푸짐한 양 최강 (아주대 상권)',
+        source: '커뮤니티 운영진 추천 · 입주예정자 방문 인증 (11/23)',
+        mapUrl: ''
+      },
+      {
+        name: '꿍냐우',
+        zone: 'near',
+        area: '단지 맞은편',
+        cuisine: '쌀국수 · 아시안',
+        badge: '입주자 추천',
+        badgeCls: 'tint-primary',
+        review: '단지 맞은편에서 이미 유명하다고 추천된 쌀국수 맛집.',
+        tip: '단지 바로 맞은편 도보 접근성 우수',
+        source: '입주예정자 추천 (11/20)',
+        mapUrl: ''
+      },
+      {
+        name: '남해생선구이',
+        zone: 'near',
+        area: '단지·법원 인근',
+        cuisine: '한식 · 생선구이',
+        badge: '복수 추천',
+        badgeCls: 'tint-primary',
+        review: '입주자 저장 맛집 리스트에 포함되었고, "고등어 구이가 괜찮고 밑반찬도 맛있다"는 추가 추천이 이어졌습니다.',
+        tip: '아이·가족과 함께 먹기 좋은 집밥 스타일',
+        source: '입주예정자 복수 추천 (11/20)',
+        mapUrl: ''
+      },
+      {
+        name: '짬뽕깡패',
+        zone: 'near',
+        area: '남부경찰서 앞',
+        cuisine: '중식 · 짬뽕',
+        badge: '입주자 추천',
+        badgeCls: 'tint-primary',
+        review: '남부경찰서 앞 중식 맛집으로 대표 메뉴인 꼬짬(꼬막짬뽕)이 맛있다는 추천.',
+        tip: '추천 메뉴: 꼬막짬뽕(꼬짬)',
+        source: '입주예정자 추천 (11/23)',
+        mapUrl: ''
+      },
+      {
+        name: '멘야고코로',
+        zone: 'near',
+        area: '아주대 앞',
+        cuisine: '일식 · 라멘',
+        badge: '입주자 추천',
+        badgeCls: 'tint-primary',
+        review: '아주대 앞 라멘·마제소바 맛집으로 추천되어 입주자들이 "메모 완료"로 호응한 곳.',
+        tip: '아주대 상권 대표 일식 맛집',
+        source: '입주예정자 추천 (11/20)',
+        mapUrl: ''
+      },
+      {
+        name: '미원식당',
+        zone: 'near',
+        area: '아주대 근방',
+        cuisine: '한식 · 동태찌개',
+        badge: '지역 거주자 추천',
+        badgeCls: 'tint-primary',
+        review: '동태찌개를 좋아한다면 꼭 가보라며 지역 거주 운영진이 직접 추천한 아주대 근방 식당.',
+        tip: '뜨끈한 국물·동태찌개 전문',
+        source: '지역 거주 운영진 추천 (11/23)',
+        mapUrl: ''
+      },
+      {
+        name: '수복삼계탕',
+        zone: 'near',
+        area: '법원 앞쪽',
+        cuisine: '한식 · 삼계탕',
+        badge: '입주자 추천',
+        badgeCls: 'tint-primary',
+        review: '임장·동네 구경 코스로 법원 쪽 방문 시 들르기 좋은 삼계탕 맛집으로 추천.',
+        tip: '주말 법원 무료주차 연계 코스 추천',
+        source: '입주예정자 추천 (11/23)',
+        mapUrl: ''
+      },
+      {
+        name: '츠츠 · 정진식당 · 수원삼계탕 · 삼동소바',
+        zone: 'near',
+        area: '단지·법원사거리 인근',
+        cuisine: '한식 · 소바 · 일식',
+        badge: '입주자 저장 리스트',
+        badgeCls: 'tint-warning',
+        review: '츠츠는 점심시간에 줄이 길게 설 정도로 인기이며, 정진식당·수원삼계탕·삼동소바는 입주자 개인 맛집 저장 목록으로 공유되었습니다.',
+        tip: '츠츠는 점심 피크타임 웨이팅 주의',
+        source: '입주예정자 복수 추천 (11/20)',
+        mapUrl: ''
+      },
+      {
+        name: '카츠오모이',
+        zone: 'gwang',
+        area: '광교 중흥S클래스',
+        cuisine: '돈까스',
+        badge: '강력 추천',
+        badgeCls: 'tint-primary',
+        review: '"돈가스 좋아하시면 중흥에 있는 카츠오모이 진짜 맛있다"며 강력 추천된 호수공원권 돈까스 맛집.',
+        tip: '광교호수공원·중흥 상권 나들이 코스',
+        source: '입주예정자 추천 (11/23)',
+        mapUrl: ''
+      },
+      {
+        name: '시로엔',
+        zone: 'gwang',
+        area: '광교 카페거리',
+        cuisine: '일식 · 우동',
+        badge: '입주자 추천',
+        badgeCls: 'tint-primary',
+        review: '광교 카페거리 나들이 시 꼭 가볼 우동 맛집("여기 우동 진짜 맛있어요")으로 추천.',
+        tip: '광교 카페거리 산책과 함께 방문 추천',
+        source: '입주예정자 추천 (11/23)',
+        mapUrl: ''
+      },
+      {
+        name: '연하포차나',
+        zone: 'gwang',
+        area: '수원 행궁동',
+        cuisine: '태국음식',
+        badge: '강력 추천',
+        badgeCls: 'tint-primary',
+        review: '수원의 자랑 1순위 행궁동 나들이 시 입주자가 "태국음식 연하포차나 진짜 진짜 강추"로 추천한 곳.',
+        tip: '주말 화성 행궁동 나들이 외식 코스',
+        source: '입주예정자 추천 (11/23)',
+        mapUrl: ''
+      },
+      {
+        name: '블랑제리 (용인 수지)',
+        zone: 'bakery',
+        area: '용인 수지 성복동',
+        cuisine: '베이커리 · 빵집',
+        badge: '복수 극찬 · 지도 공유',
+        badgeCls: 'tint-success',
+        review: '"가성비 좋고 성심당 저리가라 수준"이라며 빵순이 입주자가 극찬하고, 다른 입주자도 "거기 유명하고 맛있다"고 맞장구친 빵 맛집.',
+        tip: '경기 용인시 수지구 성복1로 106 벽산프라자 111-112호',
+        source: '입주예정자 복수·채팅방 운영진 추천 (11/20)',
+        mapUrl: 'https://naver.me/5DZlZeo2'
+      },
+      {
+        name: '죠스테이블',
+        zone: 'bakery',
+        area: '단지 인근',
+        cuisine: '카페 · 파이',
+        badge: '입주자 추천',
+        badgeCls: 'tint-primary',
+        review: '단지 근처 숨은 파이 맛집 카페로 입주자가 직접 소개한 곳.',
+        tip: '디저트·파이 테이크아웃 및 티타임',
+        source: '입주예정자 추천 (11/27)',
+        mapUrl: ''
+      },
+      {
+        name: '단지 인근 브루잉 감성 카페',
+        zone: 'bakery',
+        area: '단지 주변 (카카오맵)',
+        cuisine: '브루잉 커피 · 카페',
+        badge: '지역 거주자 추천 · 지도 공유',
+        badgeCls: 'tint-primary',
+        review: '단지 주변 브루잉 커피 전문점 질문에 지역 거주 운영진이 추천한 카페. 링크를 본 입주자들이 "분위기 너무 예쁘다, 자유부인 감성"이라 호평.',
+        tip: '카카오맵 링크로 정확한 위치·영업시간 바로 확인',
+        source: '지역 거주 운영진 추천 (12/8)',
+        mapUrl: 'https://place.map.kakao.com/728601813?fromAppLink=true'
+      },
+      {
+        name: '하얀풍차 · 라퐁텐 · 수원의아침',
+        zone: 'bakery',
+        area: '망포 · 흥덕 · 영통',
+        cuisine: '베이커리 · 빙수 · 스콘',
+        badge: '솔직 후기 공유',
+        badgeCls: 'tint-warning',
+        review: '아이들이 좋아하는 수원 대표 빵집 하얀풍차, 흥덕 라퐁텐(빙수 맛집), 영통 수원의아침(대파스콘 — 지역 거주자 평: "거리가 다소 있어 한 번 경험으로 만족") 등 솔직 비교 후기.',
+        tip: '참고: 광교 내 케이크 전문 베이커리를 운영하는 입주예정자도 입주 후 단지 인근 오픈 검토 중',
+        source: '입주예정자 다수·지역 거주 운영진 (11/25~11/27)',
+        mapUrl: ''
+      },
+      {
+        name: '갈속집 수지점',
+        zone: 'moha',
+        area: '모델하우스 도보 7분',
+        cuisine: '한식 · 갈비탕',
+        badge: '실방문 인증 · 유모차 OK',
+        badgeCls: 'tint-success',
+        review: '모델하우스에서 걸어서 7분 거리! 갈비탕 15,000원으로 추운 날 든든하게 먹기 좋고, 유모차를 끌고 입장 가능했던 실방문 추천 식당.',
+        tip: '경기 용인시 수지구 수지로461번길 2 · 정당계약/옵션설명회 방문 시 추천',
+        source: '입주예정자 실방문 추천 (11/20)',
+        mapUrl: 'https://naver.me/5yhFNcER'
+      },
+      {
+        name: '미가훠궈양고기',
+        zone: 'moha',
+        area: '용인 수지 (모하 인근)',
+        cuisine: '중식 · 훠궈',
+        badge: '수지 대표 맛집',
+        badgeCls: 'tint-primary',
+        review: '"대전에 성심당이 있다면 수지엔 미가훠궈"로 여러 번 언급된 수지 대표 맛집.',
+        tip: '웨이팅이 매우 긴 편이라 어린 아이 동반 시 시간대 조절 필요',
+        source: '채팅방 운영진·입주예정자 추천 (11/20·11/22)',
+        mapUrl: ''
+      },
+      {
+        name: '달빛에 구운 고등어 · 삼촌칼국수',
+        zone: 'moha',
+        area: '수지 (모하 인근)',
+        cuisine: '생선구이 · 칼국수',
+        badge: '가족 방문 추천',
+        badgeCls: 'tint-primary',
+        review: '달빛에 구운 고등어는 피크타임 대기가 있지만 주차가 편리해 아이 동반 외식에 추천. 따끈한 국물이 당길 때는 삼촌칼국수 추천.',
+        tip: '달빛에 구운 고등어 주차 편리',
+        source: '입주예정자 추천 (11/20)',
+        mapUrl: ''
+      },
+      {
+        name: '탑골순대국 · 한국순대국 · 행하령 수제비',
+        zone: 'moha',
+        area: '수지 · 동천 · 미금역 인근',
+        cuisine: '순대국 · 수제비 · 막국수',
+        badge: '모하 방문 국물 투탑',
+        badgeCls: 'tint-warning',
+        review: '수지 순대국 투탑(탑골순대국·한국순대국), 동천 인근 미금역 행하령 수제비, 산간고, 고기리 막국수, 죽전휴게소 뼈해장국 등 모하 방문 전후 추천 리스트.',
+        tip: '계약·서류·옵션 설명회로 수지 방문 시 든든한 한 끼 코스',
+        source: '채팅방 운영진 추천 (11/20·11/22)',
+        mapUrl: ''
+      }
+    ];
+
+    const TOPIC_STATS = [
+      { name: '84B 다용도실·냉장고장·중문·조명 옵션', count: 499, color: 'var(--chart-1)' },
+      { name: '마이너스옵션(마옵) & 9억 이하 신생아대출', count: 294, color: 'var(--chart-2)' },
+      { name: '초등학교 배정(매원초)·사립초·통학', count: 270, color: 'var(--chart-3)' },
+      { name: '교통(인동선·경남광·신분당선·셔틀)', count: 245, color: 'var(--chart-4)' },
+      { name: '84㎡ 중도금·잔금·LTV/DSR·전세대출', count: 236, color: 'var(--chart-5)' },
+      { name: '서류 미비·부적격·소명 일정', count: 229, color: 'var(--chart-1)' },
+      { name: '주변 맛집·카페·베이커리 추천', count: 153, color: 'var(--chart-2)' },
+      { name: '지분적립형(59㎡) 대출·보증금·전환요율', count: 126, color: 'var(--chart-3)' },
+      { name: '아동수당·부모급여·출산특례 서류', count: 118, color: 'var(--chart-4)' },
+      { name: '지분적립형(59㎡) 가산이자·조기취득·매도', count: 93, color: 'var(--chart-5)' },
+      { name: '단지설계(주차 1.5대·59B확장·층간소음)', count: 91, color: 'var(--chart-1)' },
+      { name: '소득·자산 조회 시점 및 심사 기준', count: 88, color: 'var(--chart-2)' },
+      { name: '도로명 주소(광교중앙로)·입예협 안건', count: 84, color: 'var(--chart-3)' },
+      { name: '청약통장 해지 시점 & 정책대출 우대금리', count: 71, color: 'var(--chart-4)' },
+      { name: '취득세·증여·세금', count: 66, color: 'var(--chart-5)' },
+      { name: '부부 중복당첨(84+59) 처리·통장 부활', count: 43, color: 'var(--chart-1)' }
+    ];
+
+    // ==================== STATE ====================
+    const state = {
+      mainTab: 'faq',
+      infoTab: 'overview',
+      category: 'all',
+      credibility: 'all',
+      unit: 'all',
+      query: '',
+      sort: 'default',
+      foodZone: 'all',
+      foodQuery: '',
+      openIds: new Set(['faq-1', 'faq-9', 'faq-13']), // Open 3 high-impact FAQs initially
+      allExpanded: false
+    };
+
+    // ==================== RENDER HELPERS ====================
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.remove('hidden');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => t.classList.add('hidden'), 2000);
+    }
+
+    function renderFilterPills() {
+      // Category pills
+      const catWrap = document.getElementById('category-pills');
+      catWrap.innerHTML = CATEGORIES.map(c => {
+        const cnt = c.id === 'all' ? FAQS.length : FAQS.filter(f => f.category === c.id).length;
+        const active = state.category === c.id;
+        return `<button type="button" data-cat="${c.id}" class="${active ? 'pill-active' : 'bg-[var(--background)] text-[var(--foreground)] hover:border-[var(--primary)]'} shrink-0 px-3 py-1.5 text-xs font-medium rounded-full border border-[var(--border)] transition-colors cursor-pointer">
+          ${c.label} <span class="opacity-75 tabular-nums">${cnt}</span>
+        </button>`;
+      }).join('');
+
+      // Credibility pills
+      const credWrap = document.getElementById('credibility-pills');
+      const credItems = [
+        { id: 'all', label: '전체' },
+        { id: 'high', label: '높음·공식' },
+        { id: 'good', label: '양호·현장' },
+        { id: 'medium', label: '보통·합의' },
+        { id: 'caution', label: '주의·미확정' }
+      ];
+      credWrap.innerHTML = `<span class="text-xs text-[var(--muted-foreground)] mr-0.5">신뢰도:</span>` + credItems.map(c => {
+        const active = state.credibility === c.id;
+        const dotColor = c.id === 'high' ? 'var(--success)' : c.id === 'good' ? 'var(--primary)' : c.id === 'medium' ? 'var(--warning)' : c.id === 'caution' ? 'var(--error)' : '';
+        return `<button type="button" data-cred="${c.id}" class="${active ? 'pill-active' : 'bg-[var(--background)] text-[var(--foreground)] hover:border-[var(--primary)]'} px-2.5 py-1 text-xs rounded-full border border-[var(--border)] flex items-center gap-1 transition-colors cursor-pointer">
+          ${dotColor && !active ? `<span class="w-1.5 h-1.5 rounded-full" style="background:${dotColor}"></span>` : ''}${c.label}
+        </button>`;
+      }).join('');
+
+      // Unit pills
+      const unitWrap = document.getElementById('unit-pills');
+      const unitItems = [
+        { id: 'all', label: '전체' },
+        { id: '공통', label: '공통' },
+        { id: '84㎡ 공공분양', label: '84㎡' },
+        { id: '59㎡ 지분적립형', label: '59㎡' }
+      ];
+      unitWrap.innerHTML = `<span class="text-xs text-[var(--muted-foreground)] mr-0.5">대상:</span>` + unitItems.map(u => {
+        const active = state.unit === u.id;
+        return `<button type="button" data-unit="${u.id}" class="${active ? 'pill-active' : 'bg-[var(--background)] text-[var(--foreground)] hover:border-[var(--primary)]'} px-2.5 py-1 text-xs rounded-full border border-[var(--border)] transition-colors cursor-pointer">
+          ${u.label}
+        </button>`;
+      }).join('');
+
+      // Mobile filter badge count
+      const activeSubCount = (state.credibility !== 'all' ? 1 : 0) + (state.unit !== 'all' ? 1 : 0);
+      const mBadge = document.getElementById('mobile-filter-badge');
+      if (activeSubCount > 0) {
+        mBadge.textContent = activeSubCount;
+        mBadge.classList.remove('hidden');
+      } else {
+        mBadge.classList.add('hidden');
+      }
+    }
+
+    function getFilteredFaqs() {
+      const q = state.query.trim().toLowerCase();
+      let list = FAQS.filter(item => {
+        if (state.category !== 'all' && item.category !== state.category) return false;
+        if (state.credibility !== 'all' && item.credibility !== state.credibility) return false;
+        if (state.unit !== 'all' && item.unit !== state.unit) return false;
+        if (q) {
+          const hay = [
+            item.q, item.summary, item.unit,
+            ...item.answer,
+            ...item.sources.map(s => `${s.type} ${s.who} ${s.note}`),
+            item.caution || ''
+          ].join(' ').toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      if (state.sort === 'freq') {
+        list = [...list].sort((a, b) => b.freq - a.freq);
+      } else if (state.sort === 'cred') {
+        list = [...list].sort((a, b) => CRED_META[b.credibility].rank - CRED_META[a.credibility].rank || b.freq - a.freq);
+      }
+      return list;
+    }
+
+    function renderFaqList() {
+      const list = getFilteredFaqs();
+      const wrap = document.getElementById('faq-list');
+      const empty = document.getElementById('faq-empty');
+      const summary = document.getElementById('faq-result-summary');
+      const resetBtn = document.getElementById('faq-reset-filters');
+
+      const hasFilter = state.category !== 'all' || state.credibility !== 'all' || state.unit !== 'all' || state.query.trim() !== '';
+      resetBtn.classList.toggle('hidden', !hasFilter);
+      summary.innerHTML = hasFilter
+        ? `검색/필터 결과 <strong class="text-[var(--foreground)]">${list.length}개</strong> / 전체 ${FAQS.length}개`
+        : `전체 <strong class="text-[var(--foreground)]">${list.length}개</strong> 핵심 질문 (클릭하여 상세 답변·출처 확인)`;
+
+      if (list.length === 0) {
+        wrap.innerHTML = '';
+        empty.classList.remove('hidden');
+        return;
+      }
+      empty.classList.add('hidden');
+
+      wrap.innerHTML = list.map(item => {
+        const cm = CRED_META[item.credibility];
+        const catLabel = CATEGORIES.find(c => c.id === item.category)?.label || '';
+        const isOpen = state.openIds.has(item.id);
+        return `
+          <article class="bg-[var(--card)] border border-[var(--border)] rounded-xl card-hover overflow-hidden ${isOpen ? 'faq-open' : ''}" data-faq-id="${item.id}">
+            <button type="button" class="faq-header w-full text-left p-4 sm:p-5 flex items-start justify-between gap-3 cursor-pointer" aria-expanded="${isOpen}">
+              <div class="space-y-2 min-w-0 flex-1">
+                <div class="flex flex-wrap items-center gap-1.5 text-xs">
+                  <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full border font-semibold ${cm.cls}">
+                    <span class="w-1.5 h-1.5 rounded-full bg-current shrink-0" aria-hidden="true"></span> ${cm.label}
+                  </span>
+                  <span class="px-2 py-0.5 rounded-full border tint-muted">${catLabel}</span>
+                  <span class="px-2 py-0.5 rounded-full border tint-muted">${item.unit}</span>
+                  <span class="text-[var(--muted-foreground)] tabular-nums ml-0.5">관련 대화 ${item.freq}건</span>
+                </div>
+                <h3 class="font-bold text-sm sm:text-base text-[var(--foreground)] leading-snug">Q. ${item.q}</h3>
+                <p class="text-xs sm:text-sm text-[var(--muted-foreground)] leading-relaxed">${item.summary}</p>
+              </div>
+              <span class="faq-chevron mt-1 shrink-0 w-7 h-7 rounded-lg surface-subtle border border-[var(--card-border)] flex items-center justify-center text-[var(--muted-foreground)]">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+              </span>
+            </button>
+
+            <div class="faq-body ${isOpen ? '' : 'hidden'} px-4 sm:px-5 pb-5 pt-0 space-y-4 border-t border-[var(--card-border)]">
+              <div class="pt-4 space-y-2">
+                <div class="text-xs font-semibold text-[var(--muted-foreground)]">상세 답변</div>
+                <ul class="space-y-2 text-xs sm:text-sm text-[var(--foreground)] list-disc pl-4 leading-relaxed">
+                  ${item.answer.map(line => `<li>${line}</li>`).join('')}
+                </ul>
+              </div>
+
+              <!-- Sources & Verification -->
+              <div class="rounded-lg surface-subtle border border-[var(--card-border)] p-3.5 space-y-2">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="text-xs font-semibold text-[var(--foreground)]">출처 및 검증 근거</span>
+                  <span class="text-xs px-2 py-0.5 rounded-full border ${cm.cls} font-medium">${cm.label}</span>
+                </div>
+                <div class="space-y-1.5">
+                  ${item.sources.map(s => `
+                    <div class="text-xs flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-2">
+                      <span class="shrink-0 font-semibold text-[var(--primary)]">[${s.type} · ${s.date}]</span>
+                      <span class="text-[var(--muted-foreground)]"><strong class="text-[var(--foreground)] font-medium">${s.who}</strong> — ${s.note}</span>
+                    </div>
+                  `).join('')}
+                </div>
+              </div>
+
+              ${item.caution ? `
+                <div class="rounded-lg border ${item.credibility === 'caution' ? 'tint-error' : 'tint-warning'} p-3 text-xs leading-relaxed">
+                  <strong class="font-semibold">확인·유의사항:</strong> <span class="text-[var(--foreground)]">${item.caution}</span>
+                </div>
+              ` : ''}
+
+              <div class="flex items-center justify-end gap-2 pt-1">
+                <button type="button" class="btn-copy-faq text-xs px-2.5 py-1 rounded-lg border border-[var(--border)] hover:border-[var(--primary)] text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors cursor-pointer" data-copy-id="${item.id}">
+                  요약 복사
+                </button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function renderLinks() {
+      const wrap = document.getElementById('links-grid');
+      wrap.innerHTML = USEFUL_LINKS.map(l => `
+        <a href="${l.url}" target="_blank" rel="noopener noreferrer" class="group bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 flex flex-col justify-between gap-3 card-hover no-underline">
+          <div class="space-y-1.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs text-[var(--muted-foreground)]">${l.cat}</span>
+              <span class="text-xs px-2 py-0.5 rounded-full border ${l.badgeCls} font-medium">${l.badge}</span>
+            </div>
+            <h4 class="font-bold text-sm text-[var(--foreground)] group-hover:text-[var(--link)] transition-colors">${l.title}</h4>
+            <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">${l.desc}</p>
+          </div>
+          <div class="flex items-center justify-between text-xs text-[var(--link)] font-medium pt-2 border-t border-[var(--card-border)]">
+            <span class="truncate mr-2 opacity-80">${l.url.replace(/^https?:\/\//, '').split('/')[0]}</span>
+            <span class="shrink-0">바로가기 ↗</span>
+          </div>
+        </a>
+      `).join('');
+    }
+
+    function renderFoodZonePills() {
+      const wrap = document.getElementById('food-zone-pills');
+      wrap.innerHTML = FOOD_ZONES.map(z => {
+        const cnt = z.id === 'all' ? FOOD_SPOTS.length : FOOD_SPOTS.filter(s => s.zone === z.id).length;
+        const active = state.foodZone === z.id;
+        return `<button type="button" data-food-zone="${z.id}" class="${active ? 'pill-active' : 'bg-[var(--background)] text-[var(--foreground)] hover:border-[var(--primary)]'} shrink-0 px-3 py-1 text-xs font-medium rounded-full border border-[var(--border)] transition-colors cursor-pointer">
+          ${z.label} <span class="opacity-75 tabular-nums">${cnt}</span>
+        </button>`;
+      }).join('');
+    }
+
+    function renderFood() {
+      const q = state.foodQuery.trim().toLowerCase();
+      const list = FOOD_SPOTS.filter(s => {
+        if (state.foodZone !== 'all' && s.zone !== state.foodZone) return false;
+        if (q) {
+          const hay = `${s.name} ${s.area} ${s.cuisine} ${s.review} ${s.tip} ${s.source}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+      const wrap = document.getElementById('food-grid');
+      const empty = document.getElementById('food-empty');
+      if (list.length === 0) {
+        wrap.innerHTML = '';
+        empty.classList.remove('hidden');
+        return;
+      }
+      empty.classList.add('hidden');
+
+      wrap.innerHTML = list.map(s => {
+        const searchTerm = encodeURIComponent(s.name.split('·')[0].trim() + ' ' + (s.zone === 'moha' ? '수지' : '수원 광교'));
+        const mapHref = s.mapUrl || `https://map.naver.com/p/search/${searchTerm}`;
+        const mapLabel = s.mapUrl ? '공유 지도 열기 ↗' : '네이버지도 검색 ↗';
+        return `
+          <article class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 flex flex-col justify-between gap-3 card-hover">
+            <div class="space-y-2">
+              <div class="flex flex-wrap items-center justify-between gap-1.5 text-xs">
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <span class="px-2 py-0.5 rounded-full border tint-muted">${s.area}</span>
+                  <span class="px-2 py-0.5 rounded-full border tint-muted">${s.cuisine}</span>
+                </div>
+                <span class="px-2 py-0.5 rounded-full border font-medium ${s.badgeCls}">${s.badge}</span>
+              </div>
+              <h4 class="font-bold text-sm sm:text-base text-[var(--foreground)]">${s.name}</h4>
+              <p class="text-xs sm:text-sm text-[var(--foreground)] leading-relaxed">${s.review}</p>
+              ${s.tip ? `<p class="text-xs px-2.5 py-1.5 rounded-lg surface-subtle border border-[var(--card-border)] text-[var(--muted-foreground)]"><strong class="text-[var(--foreground)] font-medium">팁:</strong> ${s.tip}</p>` : ''}
+            </div>
+            <div class="flex flex-wrap items-center justify-between gap-2 pt-2.5 border-t border-[var(--card-border)] text-xs">
+              <span class="text-[var(--muted-foreground)] truncate">출처: ${s.source}</span>
+              <a href="${mapHref}" target="_blank" rel="noopener noreferrer" class="shrink-0 font-medium text-[var(--link)] hover:underline no-underline">${mapLabel}</a>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function renderTopicBars() {
+      const max = Math.max(...TOPIC_STATS.map(t => t.count));
+      const wrap = document.getElementById('topic-bars');
+      wrap.innerHTML = TOPIC_STATS.map(t => {
+        const pct = Math.max(6, Math.round((t.count / max) * 100));
+        return `
+          <div class="space-y-1">
+            <div class="flex items-center justify-between gap-2 text-xs">
+              <span class="font-medium text-[var(--foreground)] truncate">${t.name}</span>
+              <span class="tabular-nums font-semibold text-[var(--muted-foreground)] shrink-0">${t.count}건</span>
+            </div>
+            <div class="w-full h-2 rounded-full surface-subtle overflow-hidden">
+              <div class="bar-fill h-full rounded-full" style="width:${pct}%; background-color:${t.color};"></div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function updateStats() {
+      document.getElementById('nav-faq-count').textContent = FAQS.length;
+      document.getElementById('stat-high-count').textContent = FAQS.filter(f => f.credibility === 'high').length + '건';
+      document.getElementById('stat-caution-count').textContent = FAQS.filter(f => f.credibility === 'caution').length + '건';
+    }
+
+    // ==================== EVENTS ====================
+    // Primary menu switching
+    document.querySelectorAll('[data-main-tab]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const target = btn.getAttribute('data-main-tab');
+        state.mainTab = target;
+        document.querySelectorAll('[data-main-tab]').forEach(b => b.setAttribute('aria-selected', b === btn ? 'true' : 'false'));
+        ['faq', 'info', 'report'].forEach(id => {
+          document.getElementById('panel-' + id).classList.toggle('hidden', id !== target);
+        });
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    });
+
+    // Apartment Info sub-tabs
+    document.querySelectorAll('[data-info-tab]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const target = btn.getAttribute('data-info-tab');
+        state.infoTab = target;
+        document.querySelectorAll('[data-info-tab]').forEach(b => {
+          const active = b === btn;
+          b.classList.toggle('pill-active', active);
+          b.classList.toggle('bg-[var(--background)]', !active);
+          b.classList.toggle('text-[var(--foreground)]', !active);
+        });
+        document.querySelectorAll('.info-subpanel').forEach(p => {
+          p.classList.toggle('hidden', p.id !== 'info-' + target);
+        });
+      });
+    });
+
+    // Food filters
+    document.getElementById('food-zone-pills').addEventListener('click', e => {
+      const btn = e.target.closest('[data-food-zone]');
+      if (!btn) return;
+      state.foodZone = btn.getAttribute('data-food-zone');
+      renderFoodZonePills();
+      renderFood();
+    });
+    document.getElementById('food-search').addEventListener('input', e => {
+      state.foodQuery = e.target.value;
+      renderFood();
+    });
+
+    // FAQ filters delegation
+    document.getElementById('category-pills').addEventListener('click', e => {
+      const btn = e.target.closest('[data-cat]');
+      if (!btn) return;
+      state.category = btn.getAttribute('data-cat');
+      renderFilterPills();
+      renderFaqList();
+    });
+
+    document.getElementById('credibility-pills').addEventListener('click', e => {
+      const btn = e.target.closest('[data-cred]');
+      if (!btn) return;
+      state.credibility = btn.getAttribute('data-cred');
+      renderFilterPills();
+      renderFaqList();
+    });
+
+    document.getElementById('unit-pills').addEventListener('click', e => {
+      const btn = e.target.closest('[data-unit]');
+      if (!btn) return;
+      state.unit = btn.getAttribute('data-unit');
+      renderFilterPills();
+      renderFaqList();
+    });
+
+    // Search
+    const searchInput = document.getElementById('faq-search');
+    const searchClear = document.getElementById('faq-search-clear');
+    searchInput.addEventListener('input', () => {
+      state.query = searchInput.value;
+      searchClear.classList.toggle('hidden', !state.query);
+      renderFaqList();
+    });
+    searchClear.addEventListener('click', () => {
+      searchInput.value = '';
+      state.query = '';
+      searchClear.classList.add('hidden');
+      renderFaqList();
+      searchInput.focus();
+    });
+
+    // Sort
+    document.getElementById('faq-sort').addEventListener('change', e => {
+      state.sort = e.target.value;
+      renderFaqList();
+    });
+
+    // Mobile filter toggle
+    document.getElementById('mobile-filter-toggle').addEventListener('click', () => {
+      const sec = document.getElementById('secondary-filters');
+      sec.classList.toggle('hidden');
+      sec.classList.toggle('flex');
+    });
+
+    // Expand / Collapse All
+    document.getElementById('faq-toggle-all').addEventListener('click', e => {
+      const visible = getFilteredFaqs();
+      state.allExpanded = !state.allExpanded;
+      if (state.allExpanded) {
+        visible.forEach(f => state.openIds.add(f.id));
+        e.target.textContent = '모두 접기';
+      } else {
+        state.openIds.clear();
+        e.target.textContent = '모두 펼치기';
+      }
+      renderFaqList();
+    });
+
+    // Reset filters
+    function resetAllFilters() {
+      state.category = 'all';
+      state.credibility = 'all';
+      state.unit = 'all';
+      state.query = '';
+      searchInput.value = '';
+      searchClear.classList.add('hidden');
+      renderFilterPills();
+      renderFaqList();
+    }
+    document.getElementById('faq-reset-filters').addEventListener('click', resetAllFilters);
+    document.getElementById('faq-empty-reset').addEventListener('click', resetAllFilters);
+
+    // Accordion toggle & copy
+    document.getElementById('faq-list').addEventListener('click', e => {
+      const copyBtn = e.target.closest('.btn-copy-faq');
+      if (copyBtn) {
+        const id = copyBtn.getAttribute('data-copy-id');
+        const item = FAQS.find(f => f.id === id);
+        if (item) {
+          const plain = `[광교 A17 FAQ] Q. ${item.q}\n신뢰도: ${CRED_META[item.credibility].label}\n요약: ${item.summary}\n출처: ${item.sources.map(s => `${s.type}(${s.date}) ${s.who}`).join(' / ')}`;
+          navigator.clipboard?.writeText(plain).then(() => showToast('질문·답변 요약이 복사되었습니다.')).catch(() => showToast('복사에 실패했습니다.'));
+        }
+        return;
+      }
+
+      const header = e.target.closest('.faq-header');
+      if (!header) return;
+      const article = header.closest('[data-faq-id]');
+      const id = article.getAttribute('data-faq-id');
+      if (state.openIds.has(id)) {
+        state.openIds.delete(id);
+      } else {
+        state.openIds.add(id);
+      }
+      renderFaqList();
+    });
+
+    // Credibility Modal
+    const modal = document.getElementById('cred-modal');
+    const closeModal = () => modal.classList.add('hidden');
+    document.getElementById('btn-credibility-help').addEventListener('click', () => modal.classList.remove('hidden'));
+    document.getElementById('cred-modal-close').addEventListener('click', closeModal);
+    document.getElementById('cred-modal-ok').addEventListener('click', closeModal);
+    modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeModal();
+    });
+
+    // Theme toggle
+    const themeBtn = document.getElementById('btn-theme-toggle');
+    const themeLabel = document.getElementById('theme-label');
+    function syncThemeLabel() {
+      const isDark = document.documentElement.classList.contains('dark');
+      themeLabel.textContent = isDark ? '라이트' : '다크';
+    }
+    syncThemeLabel();
+    themeBtn.addEventListener('click', () => {
+      const isDark = document.documentElement.classList.toggle('dark');
+      try { localStorage.setItem('a17-theme', isDark ? 'dark' : 'light'); } catch (e) {}
+      syncThemeLabel();
+    });
+
+    // ==================== INIT ====================
+    updateStats();
+    renderFilterPills();
+    renderFaqList();
+    renderLinks();
+    renderFoodZonePills();
+    renderFood();
+    renderTopicBars();
+  </script>
+</body>
+</html>
